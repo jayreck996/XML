@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Nintendo AU News</title>
+    <link>https://www.nintendo.com/au/news-and-articles/</link>
+    <description>Latest news and articles from Nintendo Australia</description>
+    <language>en</language>
+    <atom:link href="https://jayreck996.github.io/py-rss/nintendo.xml" rel="self" type="application/rss+xml"/>
+  </channel>
+</rss>
