@@ -5,8 +5,7 @@
     <link>https://claude.com/resources/articles</link>
     <description>Latest Claude articles from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Sun, 22 Nov 2026 21:40:32 +0000</lastBuildDate>
-    <atom:link href="https://jayreck996.github.io/py-rss/anthropic.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://jayreck996.github.io/py-anthropic/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Linked billing on the Claude Platform</title>
       <link>https://claude.com/resources/articles/linked-billing-on-claude-platform</link>
