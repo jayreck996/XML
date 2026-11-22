@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Coinbase Blog</title>
+    <link>https://www.coinbase.com/blog</link>
+    <description>Latest articles from Coinbase</description>
+    <language>en</language>
+    <atom:link href="https://jayreck996.github.io/py-coinbase/feed.xml" rel="self" type="application/rss+xml"/>
+  </channel>
+</rss>
