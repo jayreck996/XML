@@ -1,0 +1,75 @@
+<?xml version="1.0" ?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>Binance Blog</title>
+    <link>https://www.binance.com/en/blog</link>
+    <description>Latest articles from Binance</description>
+    <language>en</language>
+    <lastBuildDate>Wed, 25 Nov 2026 10:48:59 +0000</lastBuildDate>
+    <atom:link href="https://jayreck996.github.io/py-rss/binance.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>How Binance Lets You Stay in Control Across Every AI Product</title>
+      <link>https://www.binance.com/en/blog/tech/3013404283053656398</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/tech/3013404283053656398</guid>
+      <description>At Binance, we’ve built comprehensive safety measures into every AI product we’ve launched so far. In this post, we’ll go over how these guardrails work.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261124/f18a7363-9a8b-42a2-8caf-dec1bcefb673.png" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Binance Joins Europol Operation Targeting Financial Networks Behind Illegal Streaming Services</title>
+      <link>https://www.binance.com/en/blog/compliance/7505034716375479789</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/compliance/7505034716375479789</guid>
+      <description>Binance joined Interpol, Europol, Chainalysis and law enforcement officers from 11 countries for a five-day operation targeting the financial networks of illegal internet TV (IPTV) streaming services.</description>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261124/e10a8276-5be3-4d50-be11-8ab8d0a0c426.png" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Understanding Court-Ordered Asset Freezes on Binance</title>
+      <link>https://www.binance.com/en/blog/compliance/1132326221758145956</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/compliance/1132326221758145956</guid>
+      <description>Binance may be legally required to restrict specific accounts or assets when it receives a valid court order or lawful request from a competent authority.</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261123/8e850cd2-da76-4a04-bc6b-f24c0d053d9a.png" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Binance Engages Mandiant, SlowMist and Verichains for Independent Security Reviews</title>
+      <link>https://www.binance.com/en/blog/security/6305213896361554553</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/security/6305213896361554553</guid>
+      <description>Binance has engaged Mandiant, SlowMist and Verichains to conduct comprehensive, independent security reviews of its security procedures.</description>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261123/8c3028d3-72a7-49cc-998a-c1884a2c93f6.png" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>How Binance Is Built to Absorb Extreme Events</title>
+      <link>https://www.binance.com/en/blog/community/2389609752772696140</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/community/2389609752772696140</guid>
+      <description>In this post, we explain how our emergency funds cover losses and how Proof of Reserves lets you verify that user assets are backed 1:1.</description>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261120/59f4d802-9d27-43e4-a525-c4128e534e4d.png" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Yield-Bearing Collateral: How VIP and Institutional Users Put Assets to Work on Binance</title>
+      <link>https://www.binance.com/en/blog/vip/4567304387950829754</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/vip/4567304387950829754</guid>
+      <description>RWUSD, BFUSD, and LDUSDT are three yield-bearing assets on Binance that keep earning while they serve as collateral.</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261119/e99cfb01-3334-4c83-8fa0-1c16f7cc731a.png" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Global Policy Insights: CeFi to DeFi</title>
+      <link>https://www.binance.com/en/blog/policy/4693987997074576960</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/policy/4693987997074576960</guid>
+      <description>Binance’s Vision for a Unified Crypto Ecosystem</description>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261119/dfbfb12c-139e-4b64-a56f-93d9c3c56c22.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Binance Has Been Granted a Court Order in the ADGM Courts to Support Asset Recovery</title>
+      <link>https://www.binance.com/en/blog/community/4100322350300314528</link>
+      <guid isPermaLink="false">https://www.binance.com/en/blog/community/4100322350300314528</guid>
+      <description>Following the 29 October security incident, Binance has continued working around the clock to trace, freeze and recover assets connected to the attack.</description>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 -0000</pubDate>
+      <enclosure url="https://public.bnbstatic.com/image/cms/blog/20261118/ce78db32-c4b8-49a9-a1af-118e406cd88d.jpeg" type="image/jpeg" length="0"/>
+    </item>
+  </channel>
+</rss>
