@@ -5,7 +5,7 @@
     <link>https://www.minecraft.net/en-us/article</link>
     <description>Latest news and articles from Minecraft.net</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:34:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:00:53 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/py-rss/minecraft.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Mob Menagerie: Zoglin</title>
@@ -126,84 +126,6 @@
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/spicewood/screenshots/tha_header.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>New on Java Realms: Frankenstein's Map</title>
-      <link>https://www.minecraft.net/en-us/article/new-on-java-realms--frankenstein-s-map</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/new-on-java-realms--frankenstein-s-map</guid>
-      <description>The latest batch of Java Realms maps, delivered November 2026.</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/javarealms_nov26_header.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>I think Sabine is starting to notice... </p>
-<p>It all started with me reading this book while simultaneously scrolling on my phone. I think the main character was called Frankenstein, who was either a monster or a doctor; it wasn't explicitly stated if I recall correctly. The story was about the creation of artificial life from its smaller parts, and the Youtube videos I was watching in the background were trailers from our mapmakers. Reality, fiction and social media started to blend, as I wanted to create an ultimate map, by fusing them with one another.  </p>
-<p>With me. </p>
-<p>I figured out a way to upload maps directly to my consciousness, through an amazing technological feat I don’t have the time to describe here, but it was impressive. I developed a fondness for cackling maniacally. I started shouting dramatically for Sabine to fetch me more, and more maps, even though she sits next to me in the office, and I could have just asked her to take off her headphones first.  I turned into more map... than man. Today, I share with you my greatest creation – myself! (and by extension, our mapmakers’ exciting new creations!) </p>
-<p>I’M ALIVE!!! </p>
-<h2>How do I play the new Java Realms maps?  </h2>
-<p>Boot up Minecraft on your device of choice, then find Minecraft Realms in the starting menu. Press the “Configure” button, then choose the “Reset World” option on the Realm slot you’re ok with overwriting (or use the “Minigame” slot for minigames). Now you can pick the map you want to play from the corresponding categories! </p>
-<p> </p>
-</div>
-</div>
-<div class="article-media">
-<figure class="MC_imageBlockE">
-<a class="MC_imageBlockE_media_link__play" href="https://www.youtube.com/watch?v=4tGq0F0YUyo" title="A Minecraft screenshot, depicting a large museum-like structure standing in the jungle.">
-<picture>
-<img alt="A Minecraft screenshot, depicting a large museum-like structure standing in the jungle." src="/content/dam/minecraftnet/games/minecraft/realms/FOSSIL%20FRIGHTS.jpeg"/>
-</picture>
-</a>
-</figure>
-</div>
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<h2>MINIGAME: <a href="https://www.youtube.com/watch?v=4tGq0F0YUyo">FOSSIL FRIGHTS</a></h2>
-<h4>by Zeronia</h4>
-<p>In <b>Fossil Frights</b>, you are given the task to run a dinosaur museum all by yourself.  If you're thinking to yourself, that sounds like a plush gig – keep in mind this is not one of those fancy, upscale dinosaur museums all the Hollywood celebrities go to! There's water leaks, regular light outages and if there were an ice cream machine, you can rest assured it would be out of function. All the while, you have to get rid of any unwanted flies, keep tabs on the security system and solve complex puzzles and riddles to progress the story and avoid getting fired – so, a pretty typical blue-collar work experience!</p>
-<p> </p>
-</div>
-</div>
-<div class="article-media">
-<figure class="MC_imageBlockE">
-<picture>
-<img alt="A Minecraft screenshot depicting a restaurant." src="/content/dam/minecraftnet/games/minecraft/realms/CHOPPING%20BLOCK.jpeg"/>
-</picture>
-</figure>
-</div>
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<h2>MINIGAME: CHOPPING BLOCK</h2>
-<h4>by TheWorfer27, Twelfth115, &amp; Kndoa</h4>
-<p><b>Chopping Block</b> has that friend of yours who has the best Gordon Ramsay impression play as a massive chef in the middle of a kitchen – or that's the perspective from the rest of the players, as they will be the food items being prepared! The food naturally doesn't want to surrender to the fate of being eaten – they want to escape, to enjoy the world outside the kitchen and have food careers and food hobbies. This is a map that has made me think of how ethical my own food consumption is. Do chili peppers not have cartoony eyes and mouths, similar to ours that they emote with? If you stab a donut, does it not bleed a delicious type of blood? Do apples not feel pain? If there's ever been anything that has made me seriously consider veganism-but-still-not-follow-through-with-it, it would be this map!</p>
-<p> </p>
-</div>
-</div>
-<div class="article-media">
-<figure class="MC_imageBlockE">
-<picture>
-<img alt="A Minecraft screenshot depicting a ship wreckage next to a volcano island." src="/content/dam/minecraftnet/games/minecraft/realms/GET%20OFF%20THIS%20ISLAND.jpg"/>
-</picture>
-</figure>
-</div>
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<h2>MINIGAME: Get Off This Island! </h2>
-<h4>by Tintineglb &amp; Comqote </h4>
-<p>Here's a classical question: if you and your friends were stranded on a deserted island, what would you bring? I feel I have this one figured out – I'd bring a TV crew to document our attempts at survival, as I'm sure it'd make for riveting entertainment! If I could also pick a specific island, I would want one with a volcano that is eruption-prone, so there's a bit of a time limit involved as I work best under pressure. If this scenario sounds fun to you, <b>Get Off This Island!</b> is a minigame for you! Play minigames to get either food or water, or wood to build a raft – if you run out of resources, you might however have to democratically pick one of you to get off the island pronto; through the volcano's mouth! </p>
-<p> </p>
-<h1>ALSO RELEASING TODAY<br/>
- </h1>
-<h3>Minigames</h3>
-<h3> </h3>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Fri, 27 Nov 2026 15:30:37 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/javarealms_nov26_header.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Block of the Month: Stairs</title>
       <link>https://www.minecraft.net/en-us/article/minecraft-stairs</link>
       <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-stairs</guid>
@@ -322,40 +244,6 @@
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-pre-release-3/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Minecraft 26.4 Pre-Release 2</title>
-      <link>https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-2</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-26-4-pre-release-2</guid>
-      <description>Minecraft 26.4 Pre-Release 2</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-pre-release-2/new-article-hero-image.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>It's Friday! To celebrate the weekend, we're releasing the second pre-release for 26.4: Deep Freeze! This time around, we've been busy fixing bugs, with a new data pack tag added for good measure. We're now one step closer to release!</p>
-<p>Happy weekend mining!</p>
-<h2>Technical changes</h2>
-<ul><li>The Data Pack version is now 128.2</li></ul>
-<h2>Data Pack Version 128.2</h2>
-<h3>Block Tags</h3>
-<ul><li>Added <span class="MC_Effect_TextHighlightA">#wall_side_shape_override</span> - all blocks which should use their base shape instead of their collision shape for how a wall's sides should look</li></ul>
-<h2>Fixed bugs in 26.4 Pre-Release 2</h2>
-<ul><li><a href="https://bugs.mojang.com/browse/MC-181541">MC-181541</a> - Using flint and steel, lily pads, or fire charges while facing a block at the height limit doesn't show a warning and causes the player's arm to swing</li><li><a href="https://bugs.mojang.com/browse/MC-216719">MC-216719</a> - Water buckets can be used above and below the Nether</li><li><a href="https://bugs.mojang.com/browse/MC-297931">MC-297931</a> - Fireballs do not despawn when crossing a certain height, unlike wind charges</li><li><a href="https://bugs.mojang.com/browse/MC-310822">MC-310822</a> - The <span class="MC_Effect_TextHighlightA">whack</span> and <span class="MC_Effect_TextHighlightA">stab</span> animation types look identical when holding a map in first person mode</li><li><a href="https://bugs.mojang.com/browse/MC-310823">MC-310823</a> - The <span class="MC_Effect_TextHighlightA">whack</span> and <span class="MC_Effect_TextHighlightA">stab</span> animation types look identical when holding a crossbow in first person mode</li><li><a href="https://bugs.mojang.com/browse/MC-311450">MC-311450</a> - <span class="MC_Effect_TextHighlightA">block_transformer</span> item components with <span class="MC_Effect_TextHighlightA">random_block_provider</span> block state providers sometimes cycle through every specified block</li><li><a href="https://bugs.mojang.com/browse/MC-311518">MC-311518</a> - <span class="MC_Effect_TextHighlightA">copyTextureToTexture</span> passes the width and height coordinates instead of <span class="MC_Effect_TextHighlightA">sourceX + width</span> and <span class="MC_Effect_TextHighlightA">sourceY + height</span></li><li><a href="https://bugs.mojang.com/browse/MC-311547">MC-311547</a> - The <span class="MC_Effect_TextHighlightA">whack</span> and <span class="MC_Effect_TextHighlightA">stab</span> animation types look identical when holding nothing in first person mode</li><li><a href="https://bugs.mojang.com/browse/MC-311681">MC-311681</a> - Dispensers can remove TNT from primed sulfur cubes</li><li><a href="https://bugs.mojang.com/browse/MC-312844">MC-312844</a> - Walls below honey blocks don't become tall, unlike walls below slime blocks</li><li><a href="https://bugs.mojang.com/browse/MC-312887">MC-312887</a> - Straw beds don't play their breaking sound when broken by a fluid</li><li><a href="https://bugs.mojang.com/browse/MC-313113">MC-313113</a> - The game crashes when copying too much text</li><li><a href="https://bugs.mojang.com/browse/MC-313125">MC-313125</a> - The cursor disappears and cannot be used after pressing the up/down arrow keys in the sign editing UI</li><li><a href="https://bugs.mojang.com/browse/MC-313183">MC-313183</a> - Glowing falling blocks have a darker outline that changes shade with each face's direction</li><li><a href="https://bugs.mojang.com/browse/MC-313251">MC-313251</a> - Pressing the debug key bind that toggles advanced tooltips in the "Items" tab of the statistics menu doesn't update tooltips until the screen is reopened</li><li><a href="https://bugs.mojang.com/browse/MC-313288">MC-313288</a> - The texture of Steve's face is outdated in the Spectator mode hotbar icons</li><li><a href="https://bugs.mojang.com/browse/MC-313300">MC-313300</a> - Pigs and striders regain their speed boosts after reloading the world</li><li><a href="https://bugs.mojang.com/browse/MC-313302">MC-313302</a> - Icicles use the light blue map color instead of the ice map color, unlike other ice blocks</li><li><a href="https://bugs.mojang.com/browse/MC-313303">MC-313303</a> - Sculk sensors aren't activated upon retrieving music discs from jukeboxes with chests above them</li><li><a href="https://bugs.mojang.com/browse/MC-313305">MC-313305</a> - The "Open/Close Inventory" key bind fails to close the inventory after closing the overlapping recipe book with the Escape key after searching</li><li><a href="https://bugs.mojang.com/browse/MC-313307">MC-313307</a> - Unfinished player reports aren't saved as drafts when you're disconnected after clicking the "Continue Editing" button</li><li><a href="https://bugs.mojang.com/browse/MC-313317">MC-313317</a> - The narrator doesn't read the online statuses of friends in the friends menu</li><li><a href="https://bugs.mojang.com/browse/MC-313329">MC-313329</a> - Jigsaw pieces rejected by their corner constraints prevent other pieces from generating in their place</li><li><a href="https://bugs.mojang.com/browse/MC-313331">MC-313331</a> - Silent ice balls play their impact sounds</li><li><a href="https://bugs.mojang.com/browse/MC-313332">MC-313332</a> - Silent camels and camel husks play their recovery sounds when recovering from dashes</li><li><a href="https://bugs.mojang.com/browse/MC-313343">MC-313343</a> - Pushing sulfur cubes with the cold archetype plays their hit sound instead of their push sound</li><li><a href="https://bugs.mojang.com/browse/MC-313398">MC-313398</a> - Breaking furnaces that have stored recipes which aren't cooking recipes disconnects players</li><li><a href="https://bugs.mojang.com/browse/MC-313449">MC-313449</a> - The game crashes when placing speleothems on non-speleothem blocks added to the <span class="MC_Effect_TextHighlightA">#speleothems</span> tag</li><li><a href="https://bugs.mojang.com/browse/MC-313464">MC-313464</a> - The sounds of throwing ice balls are controlled by the "Friendly Mobs" sound category instead of "Players"</li><li><a href="https://bugs.mojang.com/browse/MC-313483">MC-313483</a> - Splash and bubble particles now always appear at the player's feet when in contact with water</li><li><a href="https://bugs.mojang.com/browse/MC-313484">MC-313484</a> - The game crashes when a <span class="MC_Effect_TextHighlightA">randomized_int</span> block state provider samples an out of range integer value</li><li><a href="https://bugs.mojang.com/browse/MC-313531">MC-313531</a> - The narrator says that left-clicking items while holding bundles places the bundles, rather than storing the items in them</li><li><a href="https://bugs.mojang.com/browse/MC-313537">MC-313537</a> - Failed <span class="MC_Effect_TextHighlightA">/effect</span> commands report zero targets when used on non-living entities</li></ul>
-<h2>Get the Pre-Release</h2>
-<p>Pre-Releases are available for Minecraft: Java Edition. To install the Pre-Release, open up the <a href="/content/minecraft-net/language-masters/download">Minecraft Launcher</a> and enable snapshots in the "Installations" tab.</p>
-<p><b>Testing versions can corrupt your world, so please backup and/or run them in a different folder from your main worlds.</b></p>
-<p>Cross-platform server jar:</p>
-<ul><li><a href="https://piston-data.mojang.com/v1/objects/63feac922579f0c3e0081bf1c41613de8feb5db9/server.jar">Minecraft server jar</a></li></ul>
-<p>Report bugs here:</p>
-<ul><li><a href="https://bugs.mojang.com/projects/MC/summary">Minecraft issue tracker</a>!</li></ul>
-<p>Want to give feedback?</p>
-<ul><li>For any feedback and suggestions, head over to the <a href="https://feedback.minecraft.net/">Feedback site</a>. If you're feeling chatty, join us over at the <a href="https://discordapp.com/invite/minecraft">official Minecraft Discord</a>.</li></ul>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Fri, 27 Nov 2026 11:30:00 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-pre-release-2/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Marketplace Content December 2026</title>
       <link>https://www.minecraft.net/en-us/article/marketplace-content-december-2026</link>
       <guid isPermaLink="false">https://www.minecraft.net/en-us/article/marketplace-content-december-2026</guid>
@@ -376,6 +264,35 @@
 </div>]]></content:encoded>
       <pubDate>Tue, 01 Dec 2026 19:00:45 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/marketplace/MarketplacDec26_DotNet_1170x500.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Play the Deep Freeze on December 8</title>
+      <link>https://www.minecraft.net/en-us/article/deep-freeze-official-release-date</link>
+      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/deep-freeze-official-release-date</guid>
+      <description>tbd</description>
+      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_DeepFreeze_.Net_1170x500.png" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_articleGridA_mediaBlock">
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p>The temperature is about to drop in the Overworld, are you ready? Have you filled your bundles with everything you need to bundle up? Do you have spare chests ready for all the ice you’re going to bring back for bricks? Is your throwing arm warm enough for all the ice balls that need tossing, and are your legs even warmer for the frostbites you need to flee? I have done NONE of these things, so it’s up to you to be ready because on <b>December 8,</b> The Deep Freeze drops! As are the icicles, so watch out! </p>
+<p> </p>
+<h1>Frozen Foes</h1>
+<p>The new frozen zombie variant, the frostbite, lurks in the new ice cave biome. Watch out or they’ll hit you with an ice ball! The ice caves are filled with less dangerous things like icicles and ice crystals, too. There’s brittle ice that is totally safe, unless you stand on it too long. Then it cracks and you risk falling through a crevasse! But otherwise it’s fine! Except for the baby frostbites. Brrr! GRRRRR! Errrrr… maybe we should run now?</p>
+<p> </p>
+<h1>Chilly Castles</h1>
+<p>You don’t have to build a castle, but the opportunity for alliteration was there and I took it! With two new brick sets – packed ice and snow – and a full set of calcite blocks – including pillars!!! – the Overworld is your ice-cold oyster. I envision frozen moats surrounding ca– there I go with the castles again. Let me try again. There could be snowy strongholds, which I now realize is another type of castle. OK, one more try. Huge mansion-like buildings in the beautifully blue ice brick hue, with towering calcite pillar towers and a throne room made of snow. OK, FINE, IT’S A CASTLE! You got me. What can I say, the cold makes me feel regal. </p>
+<p> </p>
+<h1>More Minecraft Music</h1>
+<p>Now that we’ve moved on from castle-gate (ooooh… I should add some icicle gates to my castle!), we can focus on the musical part of The Deep Freeze: the new music disc and jukebox playlist! Music aficionados and anyone who feels like it can add the new music disc, composed by Hyper Potions, to their collection. That collection can now be more curated than ever thanks to the new jukebox playlist function! Pop a chest over a jukebox block, fill it with different music discs – or the same one for the brave, repeat pioneers – and enjoy multiple tunes playing one after another. Revolutionary! </p>
+<p> </p>
+<p><span class="MC_Text_Style_Strike">Circle</span> Square December 8 in your calendar and get ready for the Deep Freeze – and the temperature! – to drop! </p>
+<div> </div>
+</div>
+</div>
+</div>]]></content:encoded>
+      <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_DeepFreeze_.Net_1170x500.png" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
