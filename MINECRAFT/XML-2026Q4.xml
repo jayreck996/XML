@@ -5,7 +5,7 @@
     <link>https://www.minecraft.net/en-us/article</link>
     <description>Latest news and articles from Minecraft.net</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:13:57 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:19:21 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/py-rss/minecraft.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Mob Menagerie: Zoglin</title>
@@ -124,6 +124,51 @@
 </div>]]></content:encoded>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/spicewood/screenshots/tha_header.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Play the Deep Freeze today</title>
+      <link>https://www.minecraft.net/en-us/article/play-deep-freeze</link>
+      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/play-deep-freeze</guid>
+      <description>The Deep Freeze is now available in Minecraft: Bedrock Edition and Java Edition as a free game drop. Battle frostbite mobs with ice balls, build snow forts with snow bricks, and discover ice crystals among the new frozen features.</description>
+      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Minecraft_DeepFreeze_NetBlog_1170x500.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_articleGridA_mediaBlock">
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p>It’s c-c-c-cold in here! It’s no wonder why, the Deep Freeze has dropped into Minecraft! It’s now available for free* in both Minecraft: Bedrock Edition and Minecraft: Java Edition. </p>
+</div>
+</div>
+<div class="article-media">
+<figure class="MC_imageBlockE">
+<a class="MC_imageBlockE_media_link__play" href="https://youtu.be/YabFtogn8AU">
+<picture>
+<img alt="" src="/content/dam/minecraftnet/games/minecraft/screenshots/MC_Holiday26-DeepFreeze_YT-Thumbnail.jpg?v=1796637100715"/>
+</picture>
+</a>
+</figure>
+</div>
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p>That explains why everything seems covered in ice, which is nice but I think we need to defrost some of it if we’re going to get back into the game. There’s no time to waste, there are frostbites to fight off with ice balls, snow forts to build with snow bricks, and ice crystals to admire – among many other frozen features. Luckily, I am an expert <span class="MC_Text_Style_Strike">rule</span> ice breaker so let’s excavate this glorious glacier together!  </p>
+</div>
+</div>
+<div class="article-media">
+<figure class="MC_imageBlockE">
+<picture>
+<img alt="" src="/content/dam/minecraftnet/games/minecraft/screenshots/Deep-freeze-Extreme-1280.jpg?v=1796723871177"/>
+</picture>
+</figure>
+</div>
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p><span class="TextRun SCXW167832390 BCX0" data-contrast="auto" style="">*Requires Minecraft: Bedrock Edition or Minecraft: Java Edition (sold separately). Online console multiplayer requires a platform specific online subscription (sold separately). </span> </p>
+</div>
+</div>
+</div>]]></content:encoded>
+      <pubDate>Tue, 08 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Minecraft_DeepFreeze_NetBlog_1170x500.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Building Blocks: Pillager Outpost</title>
@@ -351,7 +396,7 @@
       <title>Play the Deep Freeze on December 8</title>
       <link>https://www.minecraft.net/en-us/article/deep-freeze-official-release-date</link>
       <guid isPermaLink="false">https://www.minecraft.net/en-us/article/deep-freeze-official-release-date</guid>
-      <description>tbd</description>
+      <description>Is your throwing arm warm enough for all the ice balls that need tossing, and are your legs even warmer for the frostbites you need to flee? You better be ready because on December 8, The Deep Freeze drops!</description>
       <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MC_DeepFreeze_.Net_1170x500.png" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
 <div class="MC_articleGridA_mediaBlock">
 <div class="article-text">
