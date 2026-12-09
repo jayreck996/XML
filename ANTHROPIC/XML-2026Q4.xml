@@ -5,7 +5,7 @@
     <link>https://claude.com/resources/articles</link>
     <description>Latest Claude articles from Anthropic</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:16:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:34:22 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/py-rss/anthropic.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Workload Authorization Grant: an open standard for secure agent access</title>
@@ -53,7 +53,7 @@
       <enclosure url="https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents/opengraph-image/og" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Claude Tag is now generally available on Slack</title>
+      <title>Claude Tag is now generally available in Slack</title>
       <link>https://claude.com/resources/articles/claude-tag-generally-available-in-slack</link>
       <guid isPermaLink="false">https://claude.com/resources/articles/claude-tag-generally-available-in-slack</guid>
       <description>Claude Tag is now generally available in Slack, so teams can hand Claude work in a thread while admins control access, oversight, and spend.</description>
