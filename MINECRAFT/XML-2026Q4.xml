@@ -5,7 +5,7 @@
     <link>https://www.minecraft.net/en-us/article</link>
     <description>Latest news and articles from Minecraft.net</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 09:04:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:57:11 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/py-rss/minecraft.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Play the Deep Freeze today</title>
@@ -72,60 +72,6 @@
 </div>]]></content:encoded>
       <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/article-pictures/MCV_Lightbulb_MouseMode_DotNetBlogEditorial_1140x565.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Block of the Month: Stairs</title>
-      <link>https://www.minecraft.net/en-us/article/minecraft-stairs</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-stairs</guid>
-      <description>There are 58 different stair variants in Minecraft, and they are made in more or less the same way. Six blocks of a given type, arranged in a stair-shape in a 3x3 crafting grid, will get you four stairs of that type. But there is so much more to learn about them! Read our guide and find out more!</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stairs-header.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>I’ve been writing the <i>Block of the Week</i> column for this website for an honestly ridiculous eight years now, and it existed before that too – in the hands of my erstwhile colleague Marsh Davies. How is it possible that in all that time we’ve never written about <i>stairs</i>?!</p>
-<p>Perhaps it’s because stairs are actually a collection of 58 different blocks – with that number seemingly growing every time the game is updated. There are oak stairs and cobblestone stairs. Diorite stairs and deepslate tile stairs. There are bamboo stairs and tuff stairs and polished tuff stairs. You can even make stairs out of purpur, prismarine and (as of a recent update) resin bricks. </p>
-<p>Why all of these different variants? It’s because we love to give players choice. The more different options you have to build with, the more amazingly cool things you can make, and that’s what gets Team Mojang out of bed in the mornings (as well as some seriously strong coffee). </p>
-</div>
-</div>
-<div class="article-media">
-<figure class="MC_imageBlockE">
-<picture>
-<img alt="A Minecraft screenshot that depicts the recipe UI for how to craft stairs." src="/content/dam/minecraftnet/games/minecraft/screenshots/stairs-recipe.jpg?v=1796121520968"/>
-</picture>
-</figure>
-</div>
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>All of those 58 different stair variants are made in more or less the same way. Six blocks of a given type, arranged in a stair-shape in a 3x3 crafting grid, will get you four stairs of that type. Simple. </p>
-<p>But there’s another option that allows you to crank out a lot of stairs if you need them – the stonecutter can craft any type of stair except the wooden and bamboo mosaic ones. It can be automated, and even better – it’s more efficient. Six blocks will give you six stairs when run through a stonecutter, as opposed to the four you get from crafting.</p>
-<p>Placing stairs and getting them to face in the right direction can be a little tricky, but with a few handy rules you can get them to behave themselves. First, you need to point at a surface facing the gap you want them to appear. Second, pointing at the top surface or a block or the bottom half of a side of a block will cause the stairs to generate normally, while pointing at the bottom surface or the top half of a side will cause them to generate upside-down. Finally, stairs will change their shape to join with adjacent stairs – making it easy to make inner and outer corners.</p>
-<p>Why bother with all of this when you can just jump up solid blocks? Well, firstly it’s faster than jumping. Second, you don’t need to hit the jump key constantly (if you don’t have autojumping on). Third, walking up a stairway doesn’t make you hungry in the way that jumping does. So you can probably argue it’s worth the effort.</p>
-</div>
-</div>
-<div class="article-media">
-<figure class="MC_imageBlockE">
-<picture>
-<img alt="A photo of a rocky coastline with elevated stone platforms." src="/content/dam/minecraftnet/franchise/photography/places/stairs-realworld.jpg?v=1796121757095"/>
-</picture>
-<div class="MC_Link_Style_RichText">
-<p style="	text-align: center;
-"><i>Image credit: <a href="https://commons.wikimedia.org/wiki/File:Causeway-code_poet-4.jpg">Code Poet</a> // <a href="https://creativecommons.org/licenses/by-sa/2.0/deed.en">CC BY-SA 2.0</a></i></p>
-</div>
-</figure>
-</div>
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>It may or may not surprise you to learn that there are whole books that have been written about the history of real-world staircases. They’re one of the most ancient structures in architectural history, used to safely climb and descend dangerously steep slopes, particularly in remote areas. Human-made examples have been found in Mesopotamia and Egypt that are more than 8,000 years old. </p>
-<p>I say human-made, because nature is surprisingly good at making its own staircases. The Giant’s Causeway in Northern Ireland is a fantastic example – the result of a fissure in a volcano that is thought to have erupted about 50 million years ago. That fissure created 40,000 or so interlocking basalt columns, which are easy to climb like a staircase. You can easily imagine an early human seeing it and thinking: “that’s a good idea...”</p>
-<p>Today, stairs are everywhere. We take them for granted in the same way that we take doors and walls for granted. But without them, where would we be? On the ground floor, I suppose...</p>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/stairs-header.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Minecraft: Java Edition 26.4</title>
@@ -720,30 +666,24 @@
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-release-candidate-2/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Minecraft 26.4 Release Candidate 1</title>
-      <link>https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-26-4-release-candidate-1</guid>
-      <description>Minecraft 26.4 Release Candidate 1</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-release-candidate-1/new-article-hero-image.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
+      <title>Minecraft 26.4.1 Release Candidate 1</title>
+      <link>https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-1</link>
+      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-1</guid>
+      <description>Minecraft 26.4.1 Release Candidate 1</description>
+      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-1-release-candidate-1/new-article-hero-image.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
 <div class="MC_articleGridA_mediaBlock">
 <div class="article-text">
 <div class="MC_articleGridA_sectionRef"></div>
 <div class="MC_Link_Style_RichText">
-<p>Today we're shipping the first release candidate for 26.4, the Deep Freeze game drop! We've fixed a few more bugs, and if no critical issues are found, this will be the version we ship for the full release.</p>
+<p>Today we're shipping a release candidate for 26.4.1! We're addressing issues found after the release of Deep Freeze. If no further critical issues are found, this will be the version we ship for the full hotfix release.</p>
 <p>Happy mining!</p>
-<h2>Technical Changes</h2>
-<ul><li>The Data Pack version is now 129.0</li></ul>
-<h2>Data Pack Version 129.0</h2>
-<h3>Dispense Behavior Types</h3>
-<h4>Changed <span class="MC_Effect_TextHighlightA">minecraft:shoot_projectile</span></h4>
-<p>The <span class="MC_Effect_TextHighlightA">uncertainty</span> and <span class="MC_Effect_TextHighlightA">power</span> float fields have been changed to only accept values between <span class="MC_Effect_TextHighlightA">0</span> and <span class="MC_Effect_TextHighlightA">128</span></p>
-<h2>Fixed bugs in 26.4 Release Candidate 1</h2>
-<ul><li><a href="https://bugs.mojang.com/browse/MC-313660">MC-313660</a> - Breaking a straw bed now plays the <span class="MC_Effect_TextHighlightA">block.straw_bed.break_leave</span> sound event instead of <span class="MC_Effect_TextHighlightA">block.straw_bed.break</span></li><li><a href="https://bugs.mojang.com/browse/MC-313701">MC-313701</a> - The server becomes unresponsive and eventually crashes when dispensers shoot projectiles with very high power</li></ul>
+<h2>Changes</h2>
+<ul><li>Worlds over 5GB in size can now be uploaded to Realms</li></ul>
 <h2>Get the Release Candidate</h2>
 <p>Release Candidates are available for Minecraft: Java Edition. To install the Release Candidate, open up the <a href="/content/minecraft-net/language-masters/download">Minecraft Launcher</a> and enable snapshots in the "Installations" tab.</p>
 <p><b>Testing versions can corrupt your world, so please backup and/or run them in a different folder from your main worlds.</b></p>
 <p>Cross-platform server jar:</p>
-<ul><li><a href="https://piston-data.mojang.com/v1/objects/5beed0a6d37bae91cc6553a71298a7c3db0af5e8/server.jar">Minecraft server jar</a></li></ul>
+<ul><li><a href="https://piston-data.mojang.com/v1/objects/3421d558ac681505722d22bead7ce1d317265e54/server.jar">Minecraft server jar</a></li></ul>
 <p>Report bugs here:</p>
 <ul><li><a href="https://bugs.mojang.com/projects/MC/summary">Minecraft issue tracker</a>!</li></ul>
 <p>Want to give feedback?</p>
@@ -751,8 +691,8 @@
 </div>
 </div>
 </div>]]></content:encoded>
-      <pubDate>Thu, 03 Dec 2026 13:30:00 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-release-candidate-1/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-1-release-candidate-1/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Minecraft: Bedrock Edition 26.70 Changelog</title>
@@ -1028,6 +968,28 @@
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/deep_freeze_bedrock_1170x500.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
+      <title>Go green with DreamWorks Animation’s Shrek DLC</title>
+      <link>https://www.minecraft.net/en-us/article/dreamworks-animations-shrek-dlc</link>
+      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/dreamworks-animations-shrek-dlc</guid>
+      <description>Go green with DreamWorks Animation’s Shrek DLC for Minecraft! Celebrate everyone’s favorite layered ogre with the Shrek Skin Pack, featuring outfit variants for Shrek, Fiona, Donkey, Puss in Boots, and more. Add some swamp-worthy style with separately purchasable Character Creator items and emotes, from ogre ears and Lord Farquaad’s hat to Shrek’s signature roar and Donkey’s levitation. This fairy-tale collection is available now in the Minecraft Marketplace and Dressing Room, just in time for the holidays. Cue the fanfare!</description>
+      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/marketplace/minecraft_shrek_skin%20pack_net%20blog_1170x500.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_articleGridA_mediaBlock">
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p>Who is our favorite green swamp-dwelling ogre? It is of course the iconic and gloriously green Shrek, the protagonist of DreamWorks Animation’s Shrek series of films. Once upon a time, Shrek and his hapless sidekick, Donkey, formed an unlikely duo and set off on a magical quest. Things may not have gone <i>exactly</i> as planned, but ultimately, he taught us a valuable lesson about accepting ourselves. And that’s why we love the ogre! (He has layers, remember?)  </p>
+<p>In honor of all things Shrek, we present a collection of Shrek–inspired cosmetic content, just in time for the Holidays! Queue the fanfare!   </p>
+<p>This enchanting DLC content encompasses a Minecraft Marketplace skin pack, as well as Character Creator items and emotes that can be bought separately in the Minecraft Dressing Room - all inspired by the iconic characters of the Shrek universe.  <br/>
+</p>
+<p>The Shrek Skin Pack contains multiple outfit variants for favorite characters like Shrek, Fiona, Donkey, Puss in Boots and more. Character Creator items include donkey and ogre ears, Lord Farquaad’s hat and Shrek’s signature outfit, while emotes allow you to roar like Shrek, dance like the Pied Piper, or levitate like Donkey! </p>
+<p>Pssst... The collection is available now in the <a href="https://www.minecraft.net/en-us/marketplace/pdp?id=4be55dbf-d17a-4b35-af98-a343b4701814">Marketplace</a> and Dressing Room! </p>
+</div>
+</div>
+</div>]]></content:encoded>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0000</pubDate>
+      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/marketplace/minecraft_shrek_skin%20pack_net%20blog_1170x500.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
       <title>Play the Deep Freeze on December 8</title>
       <link>https://www.minecraft.net/en-us/article/deep-freeze-official-release-date</link>
       <guid isPermaLink="false">https://www.minecraft.net/en-us/article/deep-freeze-official-release-date</guid>
@@ -1108,7 +1070,7 @@ The **Velocity Prize** challenges students ages 13–16 to use coding and comput
 </div>
 </div>
 </div>]]></content:encoded>
-      <pubDate>Thu, 10 Dec 2026 12:00:00 +1300</pubDate>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +1300</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/education-edition/screenshots/MCEDU_HourofAI_FieldAgent_dotNET_1170x500.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
