@@ -5,7 +5,7 @@
     <link>https://www.minecraft.net/en-us/article</link>
     <description>Latest news and articles from Minecraft.net</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:50:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:59:06 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/XML/PY-RSS/MINECRAFT/XML.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>New Year Sale 2026</title>
@@ -32,6 +32,70 @@
 </div>]]></content:encoded>
       <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Minecraft_New%20Years%20Sale_DotNet_Blog_Editorial_1170x500.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>New on Java Realms: Java Realms Day Across the World</title>
+      <link>https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026</link>
+      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026</guid>
+      <description>Celebrate Java Realms Day with seven festive Minecraft Java Realms maps and absolutely zero coal! Join Sabine and Oskar as they set aside their pranks to compare delightfully blocky holiday traditions from Denmark and Sweden, complete with beetroot soup for the Allay, enchanted formal wear, and enough baked potatoes to max out anyone’s saturation. Grab a cup of Realms-nog, watch community creator Hexakon’s trailer, and discover how to load the new maps into your Minecraft: Java Edition Realm—because nothing brings us together quite like festive mapmaking!</description>
+      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/javarealms_xmas_header.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_articleGridA_mediaBlock">
+<div class="article-media">
+</div>
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p><b>SABINE:</b> In celebration of Java Realms Day, Oskar and I have decided to set our differences, tricks and pranks aside and collaborate on this festive day. Remind me again, Oskar, what's the essence of this day? </p>
+<p><b>OSKAR:</b> You’ve got your cup of Realms-nog, Realms-nuts are roasting on an open fire, and villagers are caroling outside your dirt house with those sweet, nasal tones. Yes, everyone's favorite, least made-up holiday is here - Java Realms Day! Every country usually has its own traditions to spread the joy of Java Realms mapmaking, and that's what we'd want to highlight this time around - Sabine will start by telling you a little about how the celebrations go in her home country, Denmark! </p>
+<p><b>SABINE: </b>We start the day by greeting neighbors with a very festive "Hmm", then leave a bowl of beetroot soup in the attic for the Java Realms Day Allay, before mining our way to the family fortress in the Nether. We change into our formal wear - enchanted leather armor - while enjoying a platter of Minezipan. At dinner we'll eat 64 stacks of baked potatoes, porkchops and <a href="https://denmark.dk/people-and-culture/christmas-recipes/risalamande">RisalaMob</a> before dancing around the spruce tree. </p>
+<p><b>OSKAR:</b> Wow - I'm amazed that there's such a difference from how we celebrate in Sweden! First thing in the morning we say "Hrrrm" to our close family and neighbors, then we start our festivities in our family fortress at lunchtime - instead of dinner - with our Java Realms Day buffet: 64 stacks of baked potatoes and cooked salmon, and 16 stacks of porkchops! With our saturation maxed out, we generally skip dancing around the spruce tree; we instead watch <a href="https://en.wikipedia.org/wiki/Christmas_in_Sweden#Television">an old 1958 episode of Donald Block's Java Realms Cartoon show</a>! Then we of course play the newest released Java Realms Day maps! </p>
+<p><b>SABINE:</b> Wait, hold on... You play Java Realms Days maps as well?! <i>So do we!</i> Perhaps we're not so different after all! </p>
+<p> </p>
+<h2>How do I play the new Java Realms maps?  <br/>
+</h2>
+<p>Boot up Minecraft on your device of choice, then find Minecraft Realms in the starting menu. Press the “Configure” button, then choose the “Reset World” option on the Realm slot you’re ok with overwriting (or use the “Minigame” slot for minigames). Now you can pick the map you want to play from the corresponding categories! </p>
+<p>Now, for our feature presentation - <b>Hexakon</b> from the community has produced this trailer for all the newest released maps for you all to see here! </p>
+</div>
+</div>
+<div class="article-media">
+<figure class="MC_imageBlockE">
+<a class="MC_imageBlockE_media_link__play" href="https://www.youtube.com/watch?v=n0z0-qqQpos" title="“Java Realms Day 2026” graphic featuring a central map icon over a collage of festive Minecraft builds, including Santa, a Christmas tree, and a snowy castle.">
+<picture>
+<img alt="“Java Realms Day 2026” graphic featuring a central map icon over a collage of festive Minecraft builds, including Santa, a Christmas tree, and a snowy castle." src="/content/dam/minecraftnet/games/minecraft/realms/javarealms_xmas_trailer.jpg?v=1797600477824"/>
+</picture>
+</a>
+</figure>
+</div>
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<h1>UPDATES TO CURRENT MAPS </h1>
+<h2><a href="https://www.youtube.com/watch?v=Qm_4nKsBgVs">Fossil Frights:</a><br/>
+</h2>
+<p>"A message from Museum Management: </p>
+<p>Merry Frightmas, everyone! We’ve taken some time this holiday to fix up the museum, and all the hazards are fixed! So... no more basement controls. We’ve also boarded up those nasty “shortcut” holes in the wall; hopefully you don't find any new ones. Oh yeah, we also rented out the basement to Santasaurus, so things might look a little different this year. Apparently, the elves were busy in Snowy Skirmish 2: Avalanche, so the Copper Golems have moved into the ruins for the holidays and redecorated. They’re also working in the basement, so... try not to get in their way. I’ve got a lot of new holiday tasks for you to get done, and hopefully you do better than the last poor soul who got fired. Apparently, they were so overworked they started seeing things... so stay hydrated - dinonog’s on us! Merry Frightmas!" <br/>
+</p>
+<h2>Percy's Park:  </h2>
+<p>Explore the brand-new Playground, earn experience by enjoying rides and exploring the park, and spend your levels on goodies in four new shops! This update also introduces Boulder Bash, new merchandise, relocated attractions, improved park interactions, and various visual improvements, performance updates, and bug fixes. </p>
+<h2>Snowy Skirmish 2: Avalanche: </h2>
+<p>Updated to 26.4, featuring improved Icicle and Ice ball visuals, particles, sounds and freezing effects. This update also includes fixes to sleigh, physics, player interaction, and minor visual bugs. </p>
+<p> </p>
+<h1>Bug Fixes: </h1>
+<p>Beaconators, M-Arcade, Hook, Line, &amp; Creeper, Ruins of Altrac, Frostbite Frenzy, Good Phantom, Desolate Desert, Volley Charge, Eclipse of Souls, Bombermine, A Shroomy Night, Gourd Guard</p>
+<p> </p>
+<h1>Back on Realms: <br/>
+</h1>
+<p>Makers Wars II, Shulker Rush II, Super Traitor Mystery, Destroy, Crafty Cannoneers, Random Royale, Battle Dome, Dimension Dash, Magnetism, Colouring World, Get Off This Island!, The Masquerade </p>
+<p> </p>
+<h2>HAPPY MAPPY! </h2>
+<p>If you want to learn how to load this content into Java Realms, you can visit this <a href="https://help.minecraft.net/hc/en-us/articles/4409253767821-Minecraft-Java-Edition-Realms-Creation-FAQ-">help site</a>. If you haven't yet tried Realms for yourself, you'll have a blue diamond on the Minecraft Realms button, located on the main screen called Minecraft: Java Edition. Click that diamond, then follow the instructions to try Realms free for 30 days.  </p>
+<p>Want to have your own Minecraft creations featured on Java Realms and on Minecraft.net? Head over to the <a href="https://minecraft.net/realms/content-creator/">Java Realms Content Creator Program page</a>. If you have questions about this process, you can find Sabine at <a href="https://x.com/Zuumchamse">Bine Birk on X</a> or me <a href="https://x.com/Oskar_Thysell">Oskar Thysell on X</a>.  </p>
+<p>Wishing you all a crafty Java Realms Day!</p>
+</div>
+</div>
+</div>]]></content:encoded>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +1300</pubDate>
+      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/javarealms_xmas_header.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Minecraft: Java Edition 26.4.1</title>
@@ -62,6 +126,48 @@
 </div>]]></content:encoded>
       <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-java-edition-26-4-1/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Minecraft Dungeons now available on iOS</title>
+      <link>https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios</link>
+      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios</guid>
+      <description>Minecraft Dungeons is now available on iOS! Learn more about the game and how to get it in this article.</description>
+      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/dungeons/key-art/MCD_Hero_1170x500.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_articleGridA_mediaBlock">
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p>“Time machines are impossible,” a grumpy university professor once told me. Then how come I’m back battling the Arch-Illager like it’s 2020 – only this time, on my phone? Explain that one, dear professor! </p>
+<p>That’s right, heroes! <a href="https://apps.apple.com/us/app/minecraft-dungeons/id6841177668">Minecraft Dungeons is now available on iOS</a>! Whether you’re venturing into its dungeons for the first time or returning for another encounter with the Arch-Illager, it’s time to gear up for adventure! </p>
+</div>
+</div>
+<div class="article-text">
+<div class="MC_articleGridA_sectionRef"></div>
+<div class="MC_Link_Style_RichText">
+<p>The iOS release includes the <b>base game and all six DLCs</b>, taking your adventure through lush jungles, frozen landscapes, the Nether, and all the way to the End. </p>
+<p>Originally created by a small and passionate team here in Stockholm, Sweden, Minecraft Dungeons is a love letter to classic dungeon crawlers. It trades building and mining for real-time combat, exploration, and the deeply important business of collecting loot from nasty mobs and hidden treasure chests.  </p>
+<p>Your quest? Stop the Arch-Illager! Armed with the Orb of Dominance and an illager army, the once shunned Archie is determined to bring the Overworld and its inhabitants under his control. We’d prefer he didn’t. </p>
+<p>Your journey takes you through forests, villages, and dangerous dungeons, battling familiar mobs and encountering new enemies along the way. Each mission brings opportunities to uncover secrets, discover equipment, and put your latest loadout to work against challenging threats. </p>
+<p> </p>
+<h1>You are what you wear </h1>
+<p>Just like <a href="https://www.minecraft.net/about-dungeons-ii">Minecraft Dungeons II</a>, your equipment shapes how you play in Minecraft Dungeons. There’s no fixed character class to lock you into one approach. Experiment with melee weapons, ranged attacks, armor, and artifacts to find a combination that suits you. </p>
+<p>Want to get up close? Gear up for melee combat. Prefer a little distance between you and whatever’s trying to hit you? Give ranged attacks a go. Found an artifact that changes your approach entirely? That’s a very good reason to rethink your loadout. </p>
+<p>And when you’re ready for a tougher challenge, higher difficulty settings give you new reasons to revisit familiar locations.  </p>
+<p>Ready to take on the Arch-Illager and the Orb of Dominance? Check out <a href="https://apps.apple.com/us/app/minecraft-dungeons/id6841177668">Minecraft Dungeons for iOS</a> now! I expect my old professor to do the same!</p>
+<p> </p>
+<p style="	text-align: center;
+">__________</p>
+<p><span class="MC_Effect_TextSmallA"><i>© 2026 Mojang AB. All Rights Reserved. Minecraft, Minecraft Dungeons, the Minecraft Dungeons logo and the Mojang Studios logo are trademarks of the Microsoft group of companies.</i></span></p>
+<p><span class="MC_Effect_TextSmallA"><i>Online multiplayer requires Microsoft account and internet. Content, features, services, online play (if applicable), and support not available in all regions, and may vary, change, or terminate.</i></span></p>
+<p><span class="MC_Effect_TextSmallA"><i><b>Specifications:</b> iOS / iPadOS 26+, iPhone 13+ and newer, A15-class iPads and newer      <br/>
+ Minecraft End User License: <a href="http://minecraft.net/eula">minecraft.net/eula</a><br/>
+ Microsoft Services Agreement (applies when using a Microsoft account): <a href="http://microsoft.com/MSA">microsoft.com/MSA</a><br/>
+ Microsoft Privacy Statement: <a href="http://privacy.microsoft.com/privacystatement">privacy.microsoft.com/privacystatement</a></i></span></p>
+</div>
+</div>
+</div>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 18:00:39 +0000</pubDate>
+      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/dungeons/key-art/MCD_Hero_1170x500.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Minecraft 26.4.1 Release Candidate 4</title>
@@ -289,36 +395,6 @@ Completing the community goals unlocks **five free Character Creator items and t
 </div>]]></content:encoded>
       <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/FarmIt_Launch_.net_1170x500.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Play the Deep Freeze in Realms</title>
-      <link>https://www.minecraft.net/en-us/article/deep-freeze-realms</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/deep-freeze-realms</guid>
-      <description>Explore The Deep Freeze in Minecraft Realms with up to ten friends on a private Bedrock Edition server. Discover ice caves, battle frostbite mobs, and watch for brittle ice above crevasses.
-
-
-Biome Pets 1.4 by Logdotzip introduces over 110 collectible pets that can evolve. The Caves: Fire and Ice by Glorious Studios adds varied caves, dangerous bosses, tameable mobs, and new ores.</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MCV_Realms_Holiday26_DotNetBlogEditorial_1170x500.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>You know that old saying, freezing is better with friends? Maybe it’s something I just made up, but that doesn’t make it any less true! The Deep Freeze has officially dropped into the Overworld, adding ice caves to excavate, frostbites to fight, and brittle ice to run around on until it cracks. All of these activities can be done solo, but it’s even more fun with a friend. Or ten! With the Realms Plus*, you can bring up to ten friends on your arctic adventures. You’ll thank me when you find yourself falling down a crevasse – they might not catch you in time, but they will be able to tell everyone how hard you faceplanted. If that’s not enough reason for you, check out these two amazing add-ons that are included in the Realms Plus and Marketplace Pass catalogue! </p>
-<p> </p>
-<h1>Biome Pets 1.4</h1>
-<p>I’ve been trying to tame creepers since they first wandered into the Overworld, and while my efforts have only resulted in a lot of explosions so far, I won’t give up. But I will postpone! Especially since Logdotzip have added over 110 pets for me to collect! That’s enough pets for me to consider sharing with some pals. But will I tell them that the pets can evolve to develop new abilities? Or battle against dark pets? And even take down the Ender Dragon? Perhaps, or should I say pethaps? No? I shouldn’t? Fine. </p>
-<p> </p>
-<h1>The Caves: Fire and Ice</h1>
-<p>This add-on celebrates the second greatest dualities of our time, the first of course being chips and chocolate. Glorious Studios have excavated an endless series of caves, that not only have infinite variations but also dangerous new bosses! But on the other side of the coin, we’ve got friendly mobs that can be tamed and new ores that can be mined. And you don’t even have to pit your friends against each other, the counterparts are baked into the environment! </p>
-<p> </p>
-<p>The Overworld is getting colder by the second, it’s time to bundle up and head out into the frozen frontier with your friends!</p>
-<p> </p>
-<p>*Requires the latest Minecraft: Bedrock Edition with access to Minecraft Marketplace (sold separately) and an active internet connection (ISP fees may apply). Play on console requires platform specific online subscription (sold separately).  </p>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Fri, 11 Dec 2026 05:00:05 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/MCV_Realms_Holiday26_DotNetBlogEditorial_1170x500.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>A decade of Minecraft Education</title>
