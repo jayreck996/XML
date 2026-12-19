@@ -5,8 +5,18 @@
     <link>https://aws.amazon.com/about-aws/whats-new/</link>
     <description>Latest announcements from Amazon Web Services</description>
     <language>en</language>
-    <lastBuildDate>Fri, 18 Dec 2026 22:48:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:58:07 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/XML/PY-RSS/AWS/XML.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Amazon VPC IPAM policies now support Network Load Balancers</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/</guid>
+      <description>Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management. Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 a</description>
+      <content:encoded><![CDATA[<p>Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Load Balancers (NLBs) use. You can now centrally configure and enforce IP allocation strategies for NLBs across AWS accounts and AWS Regions, improving operational posture and simplifying network and security management.</p>
+<p>Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 addresses, such as load balancers, databases, NAT gateways, and Elastic IP addresses. Before this feature, keeping internet-facing NLBs on approved addresses meant each application team had to allocate and map an Elastic IP address for every subnet. Now, you can add IP-based filters for NLB traffic in your networking and security constructs like access control lists, route tables, security groups, and firewalls, with confidence that NLB public IPv4 addresses come from specific IPAM pools, such as Bring Your Own IP (BYOIP) addresses or Amazon-provided contiguous IPv4 blocks. If a pool runs out of addresses, NLBs fall back to Amazon-provided addresses.</p>
+<p>The feature is available within Amazon VPC IPAM in all commercial AWS Regions and the AWS GovCloud (US) Regions, in both the Free Tier and the Advanced Tier. To get started, see the <a href="https://docs.aws.amazon.com/vpc/latest/ipam/define-public-ipv4-allocation-strategy-with-ipam-policies.html" target="_blank">IPAM policies documentation page</a>. To learn more about IPAM, see the <a href="https://docs.aws.amazon.com/vpc/latest/ipam/what-it-is-ipam.html" target="_blank">IPAM documentation</a>. For pricing details, see the IPAM tab on the <a href="https://aws.amazon.com/vpc/pricing/" target="_blank">Amazon VPC Pricing page</a>.</p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Amazon VPC Flow Logs adds support for AWS Transit Gateway NAT, routing policy, and firewall context</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-flow-logs-tgw-nat-routing-firewall/</link>
@@ -49,27 +59,6 @@
       <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/</guid>
-      <description>Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. Use GPT-6.3 Astra for demanding projects that require</description>
-      <content:encoded><![CDATA[<p>Today, AWS announces the general availability of OpenAI GPT-6.3 Astra, the new flagship model for complex coding, visual design, and professional work, on Amazon Bedrock. The successor to GPT-6.2 Astra, it's smarter, faster, and designed to carry context across revisions, collaborate with less direction, and complete more challenging professional work across coding, visual design, engineering, finance, legal, tax, and data analysis workflows. </p> 
-<p>Use GPT-6.3 Astra for demanding projects that require sustained reasoning and expert judgment, such as investigating complex codebases, reconciling competing inputs, analyzing documents and data, and creating professional deliverables. The model is designed to produce useful results with fewer detailed instructions and iterations, improving token efficiency and helping lower cost per task. With Amazon Bedrock, customers can use AWS capabilities to secure workloads, govern access, monitor usage, and audit model invocation activity. </p> 
-<p>You can get started in the Amazon Bedrock console or programmatically through supported Amazon Bedrock APIs. For information about supported AWS Regions, endpoints, APIs, features, inference profiles refer to the <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-openai.html">Amazon Bedrock documentation.</a> For pricing information, see <a href="https://aws.amazon.com/bedrock/pricing/">Amazon Bedrock pricing.</a></p>]]></content:encoded>
-      <pubDate>Fri, 11 Dec 2026 18:54:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS Network Load Balancer now supports QUIC Connection ID Encryption</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/</guid>
-      <description>AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure. When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to enc</description>
-      <content:encoded><![CDATA[<p>AWS Network Load Balancer (NLB) now supports QUIC Connection ID (CID) Encryption, which protects session privacy by encrypting the routing information carried in QUIC Connection IDs. This capability builds on NLB's QUIC passthrough support and prevents external observers from tracking connections or mapping your backend infrastructure.</p> 
-<p>When you enable CID Encryption, NLB generates encryption keys, and stores them in an ELB-managed secret in AWS Secrets Manager. Your targets use these keys to encrypt the Connection ID following the IETF QUIC-LB specification, so only NLB can decode the routing information it needs to maintain session stickiness. Observers on the network see only opaque CID values.</p> 
-<p>Keys rotate automatically every 7 days by default, and you can adjust the schedule in Secrets Manager or rotate on demand. Up to six keys can be active at once, and the oldest key is retired automatically at each rotation. Targets can retrieve keys through Secrets Manager APIs, the Secrets Manager Agent, the Amazon EKS Secrets Store CSI Driver, or Secrets Manager caching libraries.You enable CID Encryption when you create a target group.</p> 
-<p>QUIC CID Encryption is available at no additional charge in all AWS commercial, AWS GovCloud (US) and China Regions where NLB supports QUIC. <a href="https://aws.amazon.com/secrets-manager/pricing/">Standard Secrets Manager pricing</a> applies. To learn more, see the <a href="https://docs.aws.amazon.com/elasticloadbalancing/latest/network/quic-cid-encryption.html">NLB User Guide.</a></p>]]></content:encoded>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>AWS Network Firewall adds logical operators for container attribute filters</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/network-firewall-logical-operators/</guid>
@@ -110,17 +99,6 @@
 <p>Now, you can connect the IdPs of your subsidiaries, business units, or acquired companies to one IAM Identity Center instance. You can manage access to AWS accounts and applications for users from all connected IdPs in one IAM Identity Center instance. You can also give external partners access to your AWS accounts and applications through their own IdP. You control sign-in for each connected IdP, and adding an IdP doesn't affect how users from your existing IdP sign in.</p> 
 <p>This feature is available at no additional cost for IAM Identity Center instances that use an external IdP with SCIM provisioning as their identity source, in the <a href="https://docs.aws.amazon.com/accounts/latest/reference/manage-acct-regions.html#manage-acct-regions-regional-availability?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;sc_channel=el" target="_blank" rel="noopener noreferrer">17 enabled-by-default commercial AWS Regions</a>. For Regional availability, visit the <a href="https://builder.aws.amazon.com/build/capabilities/explore?trk=d8ec3b19-0f37-4f8c-8c12-189f913e205c&amp;sc_channel=el" target="_blank" rel="noopener noreferrer">AWS Capabilities by Region</a>. To learn more, see <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/connect-multiple-idps.html" target="_blank" rel="noopener noreferrer">Connect multiple external identity providers</a> in the <a href="https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html" target="_blank" rel="noopener noreferrer">IAM Identity Center User Guide</a>.</p>]]></content:encoded>
       <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/</guid>
-      <description>Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a no-cost unused access analyzer in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward leas</description>
-      <content:encoded><![CDATA[<p>Starting today, AWS Identity and Access Management (IAM) provides every account that disables role manager with a <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager_least-privilege.html#id_roles_create_role-manager_least-privilege_no-cost" target="_blank" rel="noopener noreferrer">no-cost unused access analyzer</a> in IAM Access Analyzer for 120 days, once per account. Previously, the no-cost period was 90 days, and only accounts created using the new AWS experience, where role manager is enabled by default, received the no-cost analyzer. The analyzer reports unused permissions without changing any roles or permissions, so you can scope down your roles toward least privilege.</p> 
-<p>If your account already has a no-cost analyzer, its no-cost period extends from 90 days to 120 days, counted from the date AWS created the analyzer. If your account disabled role manager before this launch and has not received a no-cost analyzer, AWS provides one the next time you disable role manager.</p> 
-<p>After the no-cost period ends, AWS removes the no-cost analyzer and its findings. The removal does not change your roles, permissions, or charges. If your account has no other unused access analyzer and you want to keep getting findings, you can create one at standard <a href="https://aws.amazon.com/iam/access-analyzer/pricing/">IAM Access Analyzer pricing</a>.</p> 
-<p>This capability is available in all commercial AWS Regions. To learn more, see the <a href="https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_role-manager.html" target="_blank" rel="noopener noreferrer">IAM User Guide</a>.</p>]]></content:encoded>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Amazon EKS Auto Mode now supports custom CoreDNS configuration</title>
@@ -297,16 +275,6 @@
       <pubDate>Tue, 15 Dec 2026 14:37:00 +0000</pubDate>
     </item>
     <item>
-      <title>Amazon S3 Vectors now supports server access logging</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/</guid>
-      <description>Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files. When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector index</description>
-      <content:encoded><![CDATA[<p>Amazon S3 Vectors now supports server access logging, providing you detailed records of the requests made to your vector buckets. You can track requests to your vector buckets and indexes, including vector writes and queries, to support security audits, access analysis, and cost attribution. Log delivery is available at no additional cost, and you pay only for the storage of the log files.</p> 
-<p>When you enable server access logging on a vector bucket, S3 delivers logs for requests to all vector indexes in that bucket to a general purpose bucket in the same account and AWS Region. Each record captures the requester, operation, vector bucket, vector index, response status, and request timing, using the same space-delimited format as S3 server access logs for general purpose buckets. Records for query requests also show whether the request included a query vector, query text, a metadata filter, or a pagination token. This lets you reuse your existing log analysis workflows to query S3 Vectors logs with any query engine of your choice such as Amazon Athena or DuckDB.</p> 
-<p>Server access logging for S3 Vectors is available in all AWS Regions except for AWS GovCloud (US) Regions. You can enable it using the AWS Management Console, AWS CLI, or the S3 Vectors API. To learn more, visit the <a href="https://aws.amazon.com/s3/features/vectors/" target="_blank" rel="noopener noreferrer">S3 Vectors overview page</a> and <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-server-logs.html" target="_blank" rel="noopener noreferrer">S3 Vectors server access logging</a> in the Amazon S3 User Guide.</p>]]></content:encoded>
-      <pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Amazon S3 server access logs now support field selection through Amazon CloudWatch</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch</guid>
@@ -347,6 +315,16 @@
       <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Amazon RDS for Db2 now supports major version upgrades to Db2 12.1</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade</link>
+      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade</guid>
+      <description>Amazon Relational Database Service (Amazon RDS) for Db2&amp;nbsp;now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and&amp;nbsp;later.​ ​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API.&amp;nbsp;A major version upgrade can change how your applications behave, so we recommend that you test the upgrade before you apply it to your production DB instances. ​ ​Major version upgrades to Db2 12.1</description>
+      <content:encoded><![CDATA[<p>Amazon Relational Database Service (Amazon RDS) for Db2&nbsp;now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and&nbsp;later.​</p> 
+<p>​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API.&nbsp;A major version upgrade can change how your applications behave, so we recommend that you test the upgrade before you apply it to your production DB instances. ​</p> 
+<p>​Major version upgrades to Db2 12.1 are supported in all AWS Regions where Amazon RDS for Db2 is offered. To learn more, see the <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Db2.Concepts.VersionMgmt.MajorUpgrade.html" target="_blank">Amazon RDS User Guide</a>.</p>]]></content:encoded>
+      <pubDate>Fri, 18 Dec 2026 08:08:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Amazon RDS for Db2 now supports CloudWatch Database Insights</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights</guid>
@@ -356,16 +334,6 @@
 <p>You turn Database Insights on or off, and choose its mode, at the DB instance level through the AWS Management Console, the AWS CLI, or the RDS API. When it's turned on, Database Insights monitors every database on the instance by default.&nbsp;To learn more, see <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DatabaseInsights.html" target="_blank">RDS UserGuide</a></p> 
 <p>Database Insights for RDS for Db2 is available in all Commercial and GovCloud regions. For pricing, see <a href="https://aws.amazon.com/cloudwatch/pricing/" target="_blank">Amazon CloudWatch pricing</a>.&nbsp;</p>]]></content:encoded>
       <pubDate>Thu, 17 Dec 2026 08:09:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/</guid>
-      <description>Amazon RDS for SQL Server and Amazon RDS for Oracle now support cross-Region automated backups for DB instances that use additional storage volumes . Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases. Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a f</description>
-      <content:encoded><![CDATA[<p><a href="https://aws.amazon.com/rds/sqlserver/" target="_blank"><u>Amazon RDS for SQL Server</u></a> and <a href="https://aws.amazon.com/rds/oracle/" target="_blank"><u>Amazon RDS for Oracle</u></a> now support cross-Region automated backups for DB instances that use <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_PIOPS.ModifyingExisting.AdditionalVolumes.html" target="_blank"><u>additional storage volumes</u></a>. Cross-Region automated backups provide an additional mechanism for disaster recovery on Amazon RDS databases.</p> 
-<p>Additional storage volumes allow you to add up to three additional volumes to increase your storage capacity up to 256 TiB. With cross-Region automated backup, you set up backup replication between your source and target AWS Region with a few steps. RDS then copies your automated snapshots and transaction logs to the target Region as soon as they are ready, so there is no copy process for you to manage. As transaction logs are uploaded to the target AWS Region frequently, you can achieve a Recovery Point Objective (RPO) of within the last few minutes. In the event of a disaster such as a source Region failure, you can perform a point-in-time-restore within minutes and recover the instance in the target Region with minimal data loss.</p> 
-<p>This feature is available for Amazon RDS for SQL Server and Amazon RDS for Oracle in all commercial AWS Regions and the AWS GovCloud (US) Regions where cross-Region automated backup is supported. To learn more on how to set up cross-Region automated backup as well as supported Region pairs, please visit the <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_ReplicateBackups.html" target="_blank">Amazon RDS user guide</a>.&nbsp;</p>]]></content:encoded>
-      <pubDate>Fri, 11 Dec 2026 15:58:00 +0000</pubDate>
     </item>
     <item>
       <title>Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region</title>
