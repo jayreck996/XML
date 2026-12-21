@@ -5,7 +5,7 @@
     <link>https://aws.amazon.com/about-aws/whats-new/</link>
     <description>Latest announcements from Amazon Web Services</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:02:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:57:09 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/XML/PY-RSS/AWS/XML.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Amazon VPC IPAM policies now support Network Load Balancers</title>
