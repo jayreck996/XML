@@ -5,7 +5,7 @@
     <link>https://www.minecraft.net/en-us/article</link>
     <description>Latest news and articles from Minecraft.net</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 17:59:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:28:45 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/XML/PY-RSS/MINECRAFT/XML.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Join the Snowball Showdown</title>
@@ -266,35 +266,6 @@ Players can earn team capes wearable in Bedrock and Java Edition, with an additi
 </div>]]></content:encoded>
       <pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-1-release-candidate-4/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Minecraft 26.4.1 Release Candidate 3</title>
-      <link>https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-26-4-1-release-candidate-3</guid>
-      <description>Minecraft 26.4.1 Release Candidate 3</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-1-release-candidate-3/new-article-hero-image.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>Another day, another release candidate! Today we're shipping the third release candidate for 26.4.1, addressing one more bug found after the release of Deep Freeze. If no further critical issues are found, this will be the version we ship for the full hotfix release.</p>
-<p>Happy mining!</p>
-<h2>Fixed bugs in 26.4.1 Release Candidate 3</h2>
-<ul><li><a href="https://bugs.mojang.com/browse/MC-313903">MC-313903</a> - Sprinting on soul soil next to a wall while wearing boots enchanted with Soul Speed with a high enough FOV displays the suffocation overlay</li></ul>
-<h2>Get the Release Candidate</h2>
-<p>Release Candidates are available for Minecraft: Java Edition. To install the Release Candidate, open up the <a href="/content/minecraft-net/language-masters/download">Minecraft Launcher</a> and enable snapshots in the "Installations" tab.</p>
-<p><b>Testing versions can corrupt your world, so please backup and/or run them in a different folder from your main worlds.</b></p>
-<p>Cross-platform server jar:</p>
-<ul><li><a href="https://piston-data.mojang.com/v1/objects/ba9564c1d7e6599a534629a2c853dd07d1235bcb/server.jar">Minecraft server jar</a></li></ul>
-<p>Report bugs here:</p>
-<ul><li><a href="https://bugs.mojang.com/projects/MC/summary">Minecraft issue tracker</a>!</li></ul>
-<p>Want to give feedback?</p>
-<ul><li>For any feedback and suggestions, head over to the <a href="https://feedback.minecraft.net/">Feedback site</a>. If you're feeling chatty, join us over at the <a href="https://discordapp.com/invite/minecraft">official Minecraft Discord</a>.</li></ul>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Tue, 15 Dec 2026 14:30:00 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-26-4-1-release-candidate-3/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Ice Hotel Community Challenge</title>
