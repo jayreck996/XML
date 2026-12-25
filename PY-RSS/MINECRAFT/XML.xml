@@ -5,7 +5,7 @@
     <link>https://www.minecraft.net/en-us/article</link>
     <description>Latest news and articles from Minecraft.net</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:38:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:58:44 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/XML/PY-RSS/MINECRAFT/XML.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Join the Snowball Showdown</title>
@@ -223,32 +223,6 @@ Además, consigue recompensas para Bedrock viendo al menos 15 minutos de directo
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/screenshots/Snowball_Showdown_Splash_NetBlog_1170x500.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>New Year Sale 2026</title>
-      <link>https://www.minecraft.net/en-us/article/new-years-sale-2026</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/new-years-sale-2026</guid>
-      <description>Treat yourself to the Minecraft Marketplace New Year Sale, running from December 17 at 10 AM PT through January 12 at 10 AM PT! Save 33% on select content, including Aether Legends and Prizma Visuals 2.2, and discover a daily doorbuster at 75% off, with titles like The Bloop and Biomes O’Plenty in the lineup. Plus, gift a Marketplace purchase before December 31 at 10 AM PT to receive a free Puffy Pine Parka, subject to restrictions. Whether your new year calls for underwater horrors or a quaint blocky farm, grab some sweet deals and make it your own!</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Minecraft_New%20Years%20Sale_DotNet_Blog_Editorial_1170x500.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>That’s almost another year in the bag! I keep expecting an achievement badge to pop over my head, proclaiming “2026 successfully completed”. Sadly, no such achievement badge exists. Happily, I can achieve happiness in other ways – such as treating myself to something from this year’s New Years Sale!  </p>
-<p>The New Year Sale will run from <b>December 17th 10AM PT</b> to <b>January 12th 10AM PT</b>, and features a slew of discounted Marketplace content (including the popular <a href="https://www.minecraft.net/marketplace/pdp/spark-universe/aether-legends/7cd8bbb7-1938-446b-930d-d572b293a935">Aether Legends</a> and <a href="https://www.minecraft.net/marketplace/pdp/starfish-studios/prizma-visuals-2.2/6adb030e-d926-4588-b590-0370beb2dabb">Prizma Visuals 2.2</a>) at <b>33%</b> off! </p>
-<p>Is that it? Of course not! During the sale, there will be 1 doorbuster a day. What’s a doorbuster? Doorbusters are featured sale items at <b>75%</b> off! (I was recently corrected that the concept is in fact metaphorical, and I am not expected to enter the office door each day with a karate kick. Will the disappointments never cease?) Notable doorbusters include <a href="https://www.minecraft.net/marketplace/pdp/mythicus/the-bloop-add--on/0096ef77-80f6-431a-b421-25d79ff02c44">The Bloop</a> and <a href="https://www.minecraft.net/marketplace/pdp/4ks-studios/biomes-o%27-plenty/5f790e2c-51d8-4765-bfd0-ca52c1e0f05f">Biomes O’Plenty,</a> so keep an eye out (metaphorically).  </p>
-<p>Oh, and don’t forget about our other ongoing promotion – with every gifted Marketplace purchase bought before the end of the year, you get a Puffy Pine Parka for free! It’s the perfect accessory to kickstart your adventures in the new wintry biome found in the Deep Freeze. Good begets good, isn’t that what they say? Just make sure you gift <b>before</b> <b>December 31 10AM PT</b> to get yours!  (Check the disclaimer, as restrictions do apply.) </p>
-<p>The New Year Sale will however continue well into the… well, new year (the sale ends on January 12th 10AM PT). So you have plenty of time to treat yourself OR pivot with any mistakenly made resolutions. Thought you’d be facing untold underwater horrors but then decided you’d prefer spending your new year cultivating a collection of pastel-colored tractors on your quaint, blocky farm? Don’t worry. Snatch up those deals when you can and make the new year what you want it to be! </p>
-<p>Shop the sale now at <a href="https://www.minecraft.net/marketplace">Minecraft Marketplace</a> or in-game at the Marketplace! And a very happy New Year! </p>
-<p> </p>
-<p><i><span class="MC_Effect_TextSmallA">Disclaimers: </span></i></p>
-<p><i><span class="MC_Effect_TextSmallA">*Requires Minecraft: Bedrock Edition, sold separately. Offer valid for qualifying gifts given via the in-game Marketplace and Dressing Room from December 17 (10:00AM PT) to December 31, 2026 (10:00PM PT). Participants in this offer must be at least 13 years old. Limit: 1 Puffy Pine Parka per person/account. Look for your item in your inventory within 24 hours from the date you gave your qualifying gift.  </span></i></p>
-<p><i><span class="MC_Effect_TextSmallA">Please note: Minecoins, subscriptions (such as Marketplace Pass and Realms Plus), exclusive content, items from Featured Servers, and free items aren't eligible for this promotion. </span></i></p>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/key-art/Minecraft_New%20Years%20Sale_DotNet_Blog_Editorial_1170x500.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>New on Java Realms: Java Realms Day Across the World</title>
       <link>https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026</link>
       <guid isPermaLink="false">https://www.minecraft.net/en-us/article/new-on-java-realms-festive-edition-2026</guid>
@@ -313,36 +287,6 @@ Además, consigue recompensas para Bedrock viendo al menos 15 minutos de directo
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/javarealms_xmas_header.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Minecraft: Java Edition 26.4.1</title>
-      <link>https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4-1</guid>
-      <description>Minecraft 26.4.1</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-java-edition-26-4-1/new-article-hero-image.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>Today's forecast: No more underground rain! We're releasing Java Edition 26.4.1 to address issues found after the release of Deep Freeze, including crashes, Realms issues, and unwanted underground showers.</p>
-<p>Happy (a little bit drier) mining!</p>
-<h2>Changes</h2>
-<ul><li>Fixed crashes on certain graphics devices</li><li>Worlds over 5GB in size can now be uploaded to Realms</li><li>Fixed an issue where resetting a realms world didn’t work correctly</li><li>The maximum FOV after applying effects is now limited to 135</li></ul>
-<h2>Fixed bugs in 26.4.1</h2>
-<ul><li><a href="https://bugs.mojang.com/browse/MC-313856">MC-313856</a> - It rains in caves in worlds updated from previous versions</li><li><a href="https://bugs.mojang.com/browse/MC-313891">MC-313891</a> - Entities are invisible on some systems</li><li><a href="https://bugs.mojang.com/browse/MC-313903">MC-313903</a> - Sprinting on soul soil next to a wall while wearing boots enchanted with Soul Speed with a high enough FOV displays the suffocation overlay</li><li><a href="https://bugs.mojang.com/browse/MC-313913">MC-313913</a> - Hostile mobs no longer spawn naturally in chunks generated in previous versions</li><li><a href="https://bugs.mojang.com/browse/MC-313926">MC-313926</a> - Random flickering geometry constantly renders on some systems</li><li><a href="https://bugs.mojang.com/browse/MC-314020">MC-314020</a> - Terrain generated in previous versions appears gray on maps</li></ul>
-<h2>Get the Release</h2>
-<p>To install the Release, open up the <a href="/content/minecraft-net/language-masters/download">Minecraft Launcher</a> and click play! Make sure your Launcher is set to the "Latest Release" option.</p>
-<p>Cross-platform server jar:</p>
-<ul><li><a href="https://piston-data.mojang.com/v1/objects/20079a472e74225dc17f924ae69eb7710b372f58/server.jar">Minecraft server jar</a></li></ul>
-<p>Report bugs here:</p>
-<ul><li><a href="https://bugs.mojang.com/projects/MC/summary">Minecraft issue tracker</a>!</li></ul>
-<p>Want to give feedback?</p>
-<ul><li>For any feedback and suggestions, head over to the <a href="https://feedback.minecraft.net/">Feedback site</a>. If you're feeling chatty, join us over at the <a href="https://discordapp.com/invite/minecraft">official Minecraft Discord</a>.</li></ul>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/article-asset/2026/minecraft-java-edition-26-4-1/new-article-hero-image.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
       <title>Minecraft Dungeons now available on iOS</title>
       <link>https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios</link>
       <guid isPermaLink="false">https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios</guid>
@@ -383,46 +327,6 @@ Además, consigue recompensas para Bedrock viendo al menos 15 minutos de directo
 </div>]]></content:encoded>
       <pubDate>Fri, 18 Dec 2026 18:00:39 +0000</pubDate>
       <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/dungeons/key-art/MCD_Hero_1170x500.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Build and run your own farm in Farm it!</title>
-      <link>https://www.minecraft.net/en-us/article/farm-it</link>
-      <guid isPermaLink="false">https://www.minecraft.net/en-us/article/farm-it</guid>
-      <description>Grow your farming dreams in Farm it!, a multiplayer Minecraft farming experience from GoE-craft. Plant crops, raise animals, craft goods, and sell your harvest to turn a small plot into a thriving farm. Complete export deliveries to expand, unlock new crops and recipes, and discover seasonal additions that change monthly, while your plants and animals keep growing even when you’re offline. Share a village with up to six players, visit friends’ farms, tackle export goals together, and compete in mini-games and on leaderboards. Find Farm it! in the Minecraft server tab today - your virtual cows won’t tend themselves!</description>
-      <content:encoded><![CDATA[<img src="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/FarmIt_Launch_.net_1170x500.jpg" style="max-width:100%;display:block;margin-bottom:1em"><div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_articleGridA_mediaBlock">
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>Roughly once a year, I have a strong urge to sell all my possessions and run off to start a farm somewhere. This is despite having absolutely no proof I would do well at managing one. Well, that’s not quite true – I’ve played a lot of farming simulation games. There’s got to be some transferable skills in that, right?  </p>
-<p>But you don’t have to radically upend your life to run a farm – you can try our new multiplayer experience, <b>Farm it! from GoE-craft!</b>  </p>
-<p>In Farm it! you foster a small plot from a fledgling plot to a thriving, industrious farm. Start by buying seeds and animals to populate your farm. Cultivate and care for them, harvest the yields, turn them into higher value goods through crafting, then sell them for profit!  </p>
-<p>Expand your farm by completing export deliveries, which earn you build materials to upgrade fields, livestock areas, storage, pets and farm facilities. Eventually, as your farm grows, you’ll unlock more advanced crops, animals, recipes, construction options and other opportunities. Seasons, which change monthly, will also bring fresh crops, animals and more to the game. And, much like actual crops, your plants and animals will continue growing even when you are offline. After all, waking up to having to tend to the cows and fields is essential to a true farm experience... <br/>
-</p>
-<p>And you don’t have to go it alone! Party up and invite your friends along: up to six players can own farms within the same village. You can visit each other’s farms, team up for export goals, compete on leaderboards and participate in multiplayer mini-games. And, importantly, show off! After all, what of a beautiful blocky tree springing up in an orchard if there is no-one to impress with it?</p>
-</div>
-</div>
-<div class="article-media">
-<figure class="MC_imageBlockE">
-<picture>
-<img alt="A bustling Minecraft farm beside a lake features colorful crop plots, fruit trees, farmhouses, and a food stall marked “For sale,” with players tending the grounds." src="/content/dam/minecraftnet/games/minecraft/realms/FarmIt_Launch_.net_1280x720.jpeg?v=1797415816492"/>
-</picture>
-<div class="MC_Link_Style_RichText">
-<p style="	text-align: center;
-"><i>It takes a village to raise a... well, a farming village!</i></p>
-</div>
-</figure>
-</div>
-<div class="article-text">
-<div class="MC_articleGridA_sectionRef"></div>
-<div class="MC_Link_Style_RichText">
-<p>I guess it’s time for me to cull my urges and play Farm it! My friends can then talk me out of the ill-advised idea of running off and starting a real farm, and they can enjoy my free “manual labor” on their Minecraft farms. Everyone wins, right? </p>
-<p>Look for it in the server tab today! </p>
-</div>
-</div>
-</div>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <enclosure url="https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/realms/FarmIt_Launch_.net_1170x500.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>A decade of Minecraft Education</title>
