@@ -5,7 +5,7 @@
     <link>https://aws.amazon.com/about-aws/whats-new/</link>
     <description>Latest announcements from Amazon Web Services</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:37:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:57:55 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/XML/PY-RSS/AWS/XML.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Amazon VPC IPAM policies now support Network Load Balancers</title>
@@ -16,16 +16,6 @@
 <p>Using IPAM policies, network administrators can centrally define public IP allocation rules for AWS resources that use public IPv4 addresses, such as load balancers, databases, NAT gateways, and Elastic IP addresses. Before this feature, keeping internet-facing NLBs on approved addresses meant each application team had to allocate and map an Elastic IP address for every subnet. Now, you can add IP-based filters for NLB traffic in your networking and security constructs like access control lists, route tables, security groups, and firewalls, with confidence that NLB public IPv4 addresses come from specific IPAM pools, such as Bring Your Own IP (BYOIP) addresses or Amazon-provided contiguous IPv4 blocks. If a pool runs out of addresses, NLBs fall back to Amazon-provided addresses.</p>
 <p>The feature is available within Amazon VPC IPAM in all commercial AWS Regions and the AWS GovCloud (US) Regions, in both the Free Tier and the Advanced Tier. To get started, see the <a href="https://docs.aws.amazon.com/vpc/latest/ipam/define-public-ipv4-allocation-strategy-with-ipam-policies.html" target="_blank">IPAM policies documentation page</a>. To learn more about IPAM, see the <a href="https://docs.aws.amazon.com/vpc/latest/ipam/what-it-is-ipam.html" target="_blank">IPAM documentation</a>. For pricing details, see the IPAM tab on the <a href="https://aws.amazon.com/vpc/pricing/" target="_blank">Amazon VPC Pricing page</a>.</p>]]></content:encoded>
       <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS Partner Central now supports AWS Marketplace disbursement settings</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/</guid>
-      <description>AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP). On the Disbursements page, sellers can add bank accounts, choose the currencies each account receives, move currencies between accounts, and set their disbursement schedule. Existing settings carry over unchanged. To get started, sign in to the AWS Partner Central co</description>
-      <content:encoded><![CDATA[<p>AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).</p>
-<p>On the Disbursements page, sellers can add bank accounts, choose the currencies each account receives, move currencies between accounts, and set their disbursement schedule. Existing settings carry over unchanged.</p>
-<p>To get started, sign in to the <a href="https://us-east-1.console.aws.amazon.com/partnercentral/home" target="_blank">AWS Partner Central console</a> and choose Disbursements under Settings. To learn more, see <a href="https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html" target="_blank">Managing disbursements</a> in the AWS Marketplace Seller Guide.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>OpenAI Voyager program is now available to AWS customers in gated preview</title>
@@ -56,16 +46,6 @@
 <p>This feature is available in all AWS commercial regions at no additional cost.&nbsp;</p> 
 <p>To learn more, visit the <a href="https://docs.aws.amazon.com/mpa/latest/userguide/what-is.html">AWS Multi-party approval documentation</a>.</p>]]></content:encoded>
       <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS Marketplace sellers can now set a custom disbursement frequency</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/marketplace-disbursement-frequency/</guid>
-      <description>AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule. A custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts. For example, a seller who chooses 5 receives a disbursement every 5 days. On ea</description>
-      <content:encoded><![CDATA[<p>AWS Marketplace sellers can now choose how often they receive disbursements by setting a custom frequency of every 2 to 14 days. Until now, sellers could choose only a daily or monthly schedule.</p>
-<p>A custom frequency gives sellers more control over their cash flow without switching to daily payments. It also lets sellers time disbursements to match their own finance processes, such as when they reconcile their accounts. For example, a seller who chooses 5 receives a disbursement every 5 days. On each scheduled date, AWS Marketplace disburses any funds collected from buyers since the last disbursement. Sellers can change their schedule at any time, and existing daily and monthly schedules carry over unchanged.</p>
-<p>To get started, sign in to the <a href="https://us-east-1.console.aws.amazon.com/partnercentral/home" target="_blank">AWS Partner Central console</a>, choose Disbursements under Settings, and choose a custom frequency under Disbursement schedule. To learn more, see <a href="https://docs.aws.amazon.com/marketplace/latest/userguide/managing-disbursements.html" target="_blank">Managing disbursements</a> in the AWS Marketplace Seller Guide.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Amazon EC2 M8gd instances are now available in additional regions</title>
@@ -108,17 +88,6 @@
       <pubDate>Tue, 22 Dec 2026 15:40:00 +0000</pubDate>
     </item>
     <item>
-      <title>Amazon EC2 C9g, C9gd, M9g, and M9gd instances are now available in AWS Asia Pacific (Mumbai) region</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c9g-m9g-instances-aws-asia-pacific-mumbai/</guid>
-      <description>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2. C9g and C9gd instances and M9g and M9gd instances deliver up to 25% better compute performance than AWS Graviton4-based C8g, C8gd, M8g, and M8gd instances</description>
-      <content:encoded><![CDATA[<p>Starting today, Amazon Elastic Compute Cloud (Amazon EC2) C9g, C9gd, M9g, and M9gd instances are available in the AWS Asia Pacific (Mumbai) region. These instances are powered by AWS Graviton5 processors, the fifth generation of custom-designed CPUs, which deliver the best price performance for a broad range of workloads running on Amazon EC2.</p> 
-<p><a href="https://aws.amazon.com/ec2/instance-types/c9g/">C9g and C9gd instances</a> and <a href="https://aws.amazon.com/ec2/instance-types/m9g/">M9g and M9gd instances</a> deliver up to 25% better compute performance than AWS Graviton4-based C8g, C8gd, M8g, and M8gd instances. They are up to 30% faster for databases, up to 35% faster for web applications, and up to 35% faster for machine learning. These instances are built on the sixth-generation <a href="https://aws.amazon.com/ec2/nitro/">AWS Nitro System</a> and are the first to feature the <a href="https://aws.amazon.com/blogs/compute/aws-nitro-isolation-engine-formally-verifying-the-hypervisor-in-the-aws-nitro-system/">Nitro Isolation Engine</a>. The Isolation Engine uses formal verification to provide mathematical assurance that customer workloads are isolated from each other and from AWS operators, pioneering a new standard for mathematically proven cloud security.</p> 
-<p>C9g instances are ideal for compute-intensive workloads such as high-performance computing (HPC), batch processing, gaming, video encoding, scientific modeling, distributed analytics, CPU-based machine learning (ML) inference, real-time analytics, and ad serving. M9g instances serve a broad range of general-purpose workloads, including application servers, microservices, gaming, caching, and containers. They also deliver the performance needed for agentic AI use cases like real-time reasoning, code generation, and multi-step orchestration. C9gd and M9gd instances add local NVMe-based SSD block-level storage for workloads that need high-speed, low-latency local storage for scratch space, temporary files, and caches.</p> 
-<p>C9g, C9gd, M9g, and M9gd instances are available for purchase in these regions via Savings Plans, On-Demand, Spot Instances, Dedicated Instances, or Dedicated Hosts. <a href="https://aws.amazon.com/ec2/graviton/level-up-with-graviton/">Level up your compute with AWS Graviton</a> and get started today with <a href="https://aws.amazon.com/ec2/instance-types/c9g/">C9g</a> and <a href="https://aws.amazon.com/ec2/instance-types/m9g/">M9g</a>.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/</guid>
@@ -138,17 +107,6 @@
       <pubDate>Tue, 22 Dec 2026 15:34:00 +0000</pubDate>
     </item>
     <item>
-      <title>Announcing database cluster groups for Amazon Aurora PostgreSQL (Preview)</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview</guid>
-      <description>Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it</description>
-      <content:encoded><![CDATA[<p>Today, AWS announces the preview of database cluster groups for Amazon Aurora PostgreSQL, a new capability to manage multiple database clusters as a group, simplifying operations and scaling while preserving the flexibility and control of independent database clusters. With database cluster group, you can coordinate operations across related database clusters, including rolling minor version upgrades, maintenance, monitoring, and backups that restore them to a consistent point in time, making it easier to keep your database clusters up to date. As demand changes, you can add database clusters to increase capacity or consolidate database clusters to reduce costs.</p> 
-<p>For applications that partition data across database clusters, database cluster groups provide a serverless routing layer with a single routing endpoint that directs each query to the database holding the data, reducing custom routing logic. The routing layer supports schema-based, hash, modulo, prefix and column function-based routing to support your existing partitioning strategy. With managed data movement, you can move tables or databases between clusters to balance demand while the source cluster continues serving traffic, and applications using the routing endpoint access the data in its new location without changing how existing applications work. You continue to access, configure, and tune each database using familiar open source tools and existing application connections.&nbsp;To learn more about database cluster groups capabilities and architecture, you can refer to our blog <a href="https://aws.amazon.com/blogs/database/database-cluster-groups-for-amazon-aurora-is-now-available-in-preview/" target="_blank" rel="noopener noreferrer">here</a>.</p> 
-<p>Database cluster groups are available in preview for Aurora PostgreSQL version 19.0 in the Amazon RDS Database Preview Environment in the US East (Ohio) Region. Database cluster groups are also <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/" target="_blank" rel="noopener noreferrer">available in preview for Aurora MySQL</a>. There is no additional charge for database cluster groups during preview, and enrolled database clusters continue to be billed at standard Aurora rates.</p> 
-<p>To learn more, see <a href="https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/databaseclustergroups.html" target="_blank" rel="noopener noreferrer">database cluster groups for Aurora</a>. Get started with database cluster groups using the Amazon <a href="https://console.aws.amazon.com/rds/" target="_blank" rel="noopener noreferrer">RDS console</a>, AWS CLI, or AWS SDK.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Amazon Cognito now supports shared managed login branding</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/</guid>
@@ -157,27 +115,6 @@
 <p>Now you can create a style once, assign it to up to 100 app clients, and update it once for all of them. For example, a company with separate web, mobile, and partner app clients can keep one brand across all three. Terms of use and privacy policy documents work the same way, and you can switch an app client to a different style or set of terms documents without deleting the existing branding style.</p> 
 <p>Shared branding styles and terms documents are available in all <a href="https://aws.amazon.com/about-aws/global-infrastructure/regional-product-services/">AWS Regions</a> where Amazon Cognito managed login is available. You can assign them with the <a href="https://console.aws.amazon.com/cognito/home">Amazon Cognito console</a>, <a href="https://docs.aws.amazon.com/cognito-user-identity-pools/latest/APIReference/API_AssociateManagedLoginBranding.html">API</a>, AWS CLI, AWS SDKs, and AWS CloudFormation. To learn more, see <a href="https://docs.aws.amazon.com/cognito/latest/developerguide/managed-login-branding.html">Apply branding to managed login pages</a>.</p>]]></content:encoded>
       <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon CloudWatch now supports AWS Config configuration items</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/</guid>
-      <description>Amazon CloudWatch now supports ingestion of AWS Config configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and Amazon CloudWatch Omni . AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured. AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni</description>
-      <content:encoded><![CDATA[<p><a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/WhatIsCloudWatchLogs.html" target="_blank">Amazon CloudWatch</a> now supports ingestion of <a href="https://docs.aws.amazon.com/config/latest/developerguide/WhatIsConfig.html" target="_blank">AWS Config</a> configuration items (CIs), so you can analyze changes to AWS resource configurations alongside operational telemetry in CloudWatch and <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/cloudwatch-omni.html" target="_blank">Amazon CloudWatch Omni</a>. AWS Config records a CI each time a resource changes, giving security, compliance, and operations teams a complete history of how resources are configured.</p>
-<p>AWS Config delivers CIs to a CloudWatch Logs log group after it records the change, so you can query changes with CloudWatch Omni, Logs Insights, or set up alarms on specific changes, such as an opened security group rule. In CloudWatch Omni, CIs sit alongside your logs, metrics, and traces, so you can ask the Omni agent what changed before an incident started. Central security teams can use CloudWatch telemetry enablement rules to consistently collect CIs and centralization rules to aggregate data across their AWS Organization into a single account and region.</p>
-<p>Delivery of AWS Config CIs to CloudWatch Logs is available in all AWS commercial Regions except Middle East (Bahrain). Delivery works with customer managed configuration recorders, and CIs are charged at standard CloudWatch Logs vended log rates.</p>
-<p>To learn more, see <a href="https://docs.aws.amazon.com/config/latest/developerguide/monitoring-vended-logs.html" target="_blank">Delivering configuration items to Amazon CloudWatch Logs</a> in the AWS Config Developer Guide and <a href="https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/telemetry-config-rules.html" target="_blank">Telemetry enablement rules</a> in the Amazon CloudWatch User Guide. For pricing, see the <a href="https://aws.amazon.com/cloudwatch/pricing/">Amazon CloudWatch pricing page</a>.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>AWS CloudFormation introduces stack alias to simplify stack renaming</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/</guid>
-      <description>AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves. A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormat</description>
-      <content:encoded><![CDATA[<p>AWS CloudFormation now supports stack alias, a simple way to rename your stacks without touching the resources they manage. You can give any existing stack a new name in a single step and update that name as many times as you need. This gives you the flexibility to align your stacks with new naming conventions, team structures, and business priorities as your organization evolves.</p> 
-<p>A stack alias adds a new name to an existing stack, and you can use it in place of the stack name in any CloudFormation operation except stack creation. Previously, renaming a stack meant recreating it, which can trigger replacement of stateful resources such as databases. With stack alias, your resources, templates, and deployment history stay unchanged, because an alias only changes how you refer to a stack. Both names keep working, so you can move your scripts, pipelines, and tools over gradually and seamlessly. Common use cases include adopting new naming conventions and aligning stack names after company mergers and reorganizations.</p> 
-<p>Stack alias is available today at no additional cost in all AWS Regions where CloudFormation is available. To learn more, see <a href="https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stack-aliases.html" target="_blank" rel="noopener noreferrer">Stack alias</a> in the AWS CloudFormation User Guide and read <a href="https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/" target="_blank" rel="noopener noreferrer">AWS CloudFormation now supports stack aliases to rename stacks without recreating them</a> on the AWS DevOps Blog for a detailed walkthrough.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)</title>
@@ -223,17 +160,6 @@
       <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>AWS Lambda now supports layers with tag-based access control for all layer versions</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/</guid>
-      <description>AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions. Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-</description>
-      <content:encoded><![CDATA[<p>AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, and delete a layer, tag the layer, and use IAM policies, including attribute-based access control (ABAC), to manage permissions for the layer and its layer versions.</p> 
-<p>Previously, layer versions existed as standalone resources in a shared namespace, and you had to manage each layer version individually. Layer versions also didn't support tags or tag-based policies. Now you can manage layer versions within a layer, and you can share or delete a layer and all of its layer versions in one operation. Layers support tags, so you can use tag-based policies to control access to a layer and its layer versions.</p> 
-<p>Layers, layer tagging, and ABAC are available in all AWS Regions where AWS Lambda is available, at no additional charge.</p> 
-<p>You can manage and tag layers using the AWS Lambda console, AWS CLI, AWS SDKs, and AWS CloudFormation. Your existing layer versions and publishing workflows keep working with no changes. To use tag-based policies, create the layer first. To get started, visit <a href="https://docs.aws.amazon.com/lambda/latest/dg/layers-resource.html">Creating and managing a layer</a> in the AWS Lambda Developer Guide.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/</guid>
@@ -242,15 +168,6 @@
 <p>With direct streaming ingestion, your applications, devices, and services can write rows to Iceberg tables with a single API call, without running ingestion infrastructure. For workloads that require near real-time data freshness, the PutRows API can lower costs by up to 80% compared to building and managing your own streaming ingestion. You can send rows in JSON or Avro OCF format, and any number of producers can write to the same table at once. S3 Tables validate every row against your table schema, write your rows into Parquet format, and compact files automatically. Rows become queryable in about a minute by any Iceberg-compatible engine, including Amazon Athena, Amazon Redshift, Apache Spark, and DuckDB.</p> 
 <p>To see where direct streaming ingestion is available, visit the S3 Tables <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables-putrows-setting-up.html#s3-tables-putrows-considerations" target="_blank" rel="noopener noreferrer">documentation</a>. You can get started using the AWS CLI, AWS SDKs, or the S3 Tables API. For pricing details, visit the <a href="https://aws.amazon.com/s3/pricing/" target="_blank" rel="noopener noreferrer">S3 pricing page</a>. To learn more, visit the S3 Tables <a href="https://aws.amazon.com/s3/features/tables/" target="_blank" rel="noopener noreferrer">overview page</a> and <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-tables.html" target="_blank" rel="noopener noreferrer">documentation</a>.</p>]]></content:encoded>
       <pubDate>Tue, 22 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon S3 server access logs now support field selection through Amazon CloudWatch</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch</guid>
-      <description>Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis. Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the Amazo</description>
-      <content:encoded><![CDATA[<p>Amazon S3 server access logs delivered through Amazon CloudWatch Logs let you choose which logging fields to include. Leave out the fields you don't need to reduce the size of your logs and the cost of storing and ingesting them. Keep only the details that matter for security, auditing, or cost analysis.</p> 
-<p>Field selection for S3 server access logs through Amazon CloudWatch is rolling out to all AWS Regions over the next few weeks. To learn more, visit the server access logging section of the <a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/sal-cw-enabling.html" target="_blank" rel="noopener noreferrer">Amazon S3 User Guide</a>.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Amazon RDS for PostgreSQL announces Extended Support minor versions 13.23-rds.20261112 ,12.22-rds.20261113, and 11.22-rds.20261202</title>
@@ -272,17 +189,6 @@
 <p>​​​You can upgrade by modifying the DB instance using the AWS Management Console, the AWS Command Line Interface (AWS CLI), or the Amazon RDS API.&nbsp;A major version upgrade can change how your applications behave, so we recommend that you test the upgrade before you apply it to your production DB instances. ​</p> 
 <p>​Major version upgrades to Db2 12.1 are supported in all AWS Regions where Amazon RDS for Db2 is offered. To learn more, see the <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Db2.Concepts.VersionMgmt.MajorUpgrade.html" target="_blank">Amazon RDS User Guide</a>.</p>]]></content:encoded>
       <pubDate>Fri, 18 Dec 2026 08:08:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amazon RDS for Db2 now supports CloudWatch Database Insights</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-cloudwatch-database-insights</guid>
-      <description>Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating system metrics. This helps you find and fix performance problems faster. Standard mode provides the core performance monitoring you need to see database load and its main causes. Advanced mode adds features such as slow SQL q</description>
-      <content:encoded><![CDATA[<p>Amazon Relational Database Service (Amazon RDS) for Db2 now supports Amazon CloudWatch Database Insights – Standard and Advanced modes. You can now monitor your RDS for Db2 instances in one view, with curated dashboards for database load, wait events, top SQL, and operating system metrics. This helps you find and fix performance problems faster.</p> 
-<p>Standard mode provides the core performance monitoring you need to see database load and its main causes. Advanced mode adds features such as slow SQL query monitoring, which finds queries that run longer than a threshold you set, along with fleet-wide monitoring across your instances.&nbsp;</p> 
-<p>You turn Database Insights on or off, and choose its mode, at the DB instance level through the AWS Management Console, the AWS CLI, or the RDS API. When it's turned on, Database Insights monitors every database on the instance by default.&nbsp;To learn more, see <a href="https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_DatabaseInsights.html" target="_blank">RDS UserGuide</a></p> 
-<p>Database Insights for RDS for Db2 is available in all Commercial and GovCloud regions. For pricing, see <a href="https://aws.amazon.com/cloudwatch/pricing/" target="_blank">Amazon CloudWatch pricing</a>.&nbsp;</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 08:09:00 +0000</pubDate>
     </item>
     <item>
       <title>Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region</title>
@@ -307,17 +213,6 @@
       <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer</title>
-      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/</link>
-      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/</guid>
-      <description>Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint. Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe </description>
-      <content:encoded><![CDATA[<p>Today, we're announcing that Amazon Elastic VMware Service (Amazon EVS) now supports the i7ie.metal-24xl Amazon Elastic Compute Cloud (Amazon EC2) bare metal instance type. We're also launching the Amazon EVS Sizer, a new tool that helps you plan your Amazon EVS host and storage needs based on your existing VMware footprint.</p> 
-<p>Amazon EC2 i7ie instances are powered by 5th generation Intel Xeon Scalable processors. Each i7ie.metal-24xl host offers 96 vCPUs, 768 GiB of memory and 60 TB of local NVMe storage for vSAN, giving you a new VMware Cloud Foundation (VCF) 9.x cluster option for storage-heavy environments that need more capacity per host.&nbsp;Compared with i7i instances, i7ie can lower your cost per GB of instance storage by up to 45%. You can deploy i7ie.metal-24xl hosts with VCF 9.0.x or 9.1.x through the Amazon EVS console or the Amazon EVS Deployment Orchestrator (EDO).</p> 
-<p>The Amazon EVS Sizer analyzes an RVTools export of your current VMware estate and calculates host and storage options on Amazon EVS. You can run it as a standalone tool, or you can ask your AI agent for solution options using the Amazon EVS Agent Skill. We're also inviting partners to use the Amazon EVS Sizer as the calculation engine for their own sizing and migration planning tools.</p> 
-<p>To get started, download the latest release from the Solutions for Amazon EVS <a href="https://github.com/aws/solutions-for-amazon-evs" target="_blank" rel="noopener noreferrer">GitHub repository</a>. You can also point your AI agent to the repository to work with the Amazon EVS Sizer and other published tools such as EDO. Support for i7ie.metal-24xl is available in all AWS Regions where both Amazon EVS and Amazon EC2 i7ie instances are offered. To learn more, visit the <a href="https://aws.amazon.com/evs/">Amazon EVS product detail page</a> and <a href="https://docs.aws.amazon.com/evs/latest/userguide/what-is-evs.html" target="_blank" rel="noopener noreferrer">user guide</a>.</p>]]></content:encoded>
-      <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Amazon EC2 M9g instances are now available in additional regions</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/</guid>
@@ -327,6 +222,14 @@
 <p>M9g instances are ideal for workloads such as open-source databases, in-memory caches, big data analytics, and memory-intensive applications.</p> 
 <p>M9g instances are available for purchase in these four regions via Savings Plans, On-Demand, Spot instances, Dedicated instances, or Dedicated hosts. <a href="https://aws.amazon.com/ec2/graviton/level-up-with-graviton/"><u>Level up your compute with AWS Graviton</u></a> and <a href="https://aws.amazon.com/ec2/instance-types/m9g/"><u>get started today.</u></a></p>]]></content:encoded>
       <pubDate>Wed, 23 Dec 2026 16:36:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Amazon EC2 M8a instances now available in the Europe (London) Region</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/</guid>
+      <description>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances. M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even</description>
+      <content:encoded><![CDATA[<p>Starting today, general-purpose Amazon EC2 M8a instances are available in the AWS Europe (London) Region. M8a instances are powered by 5th Gen AMD EPYC processors (formerly code named Turin) with a maximum frequency of 4.5 GHz, deliver up to 30% higher performance, and up to 19% better price-performance compared to M7a instances.<br> <br> M8a instances deliver 45% more memory bandwidth compared to M7a instances, making these instances ideal for even latency sensitive workloads. M8a instances deliver even higher performance gains for specific workloads. M8a instances are up to 60% faster for GroovyJVM benchmark, and up to 39% faster for Cassandra benchmark compared to Amazon EC2 M7a instances. M8a instances are SAP-certified and offer 12 sizes including 2 bare metal sizes. This range of instance sizes allows customers to precisely match their workload requirements.<br> <br> M8a instances are built using the latest sixth generation <a href="https://aws.amazon.com/ec2/nitro/" target="_blank" rel="noopener noreferrer"><u>AWS Nitro Cards</u></a> and ideal for applications that benefit from high performance and high throughput such as financial applications, gaming, rendering, application servers, simulation modeling, mid-size data stores, application development environments, and caching fleets.<br> <br> To get started, sign in to the AWS Management Console. Customers can purchase these instances via Savings Plans, On-Demand instances, and Spot instances. For more information visit the Amazon EC2 <a href="https://aws.amazon.com/ec2/instance-types/m8a" target="_blank" rel="noopener noreferrer"><u>M8a instance page</u></a>.</p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 18:09:00 +0000</pubDate>
     </item>
     <item>
       <title>Amazon EC2 C9g instances are now available in additional regions</title>
