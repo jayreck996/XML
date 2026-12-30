@@ -5,7 +5,7 @@
     <link>https://aws.amazon.com/about-aws/whats-new/</link>
     <description>Latest announcements from Amazon Web Services</description>
     <language>en</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:24:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:22:20 +0000</lastBuildDate>
     <atom:link href="https://jayreck996.github.io/XML/PY-RSS/AWS/XML.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Amazon ECS Service Connect now supports FIPS mode for service-to-service communication</title>
